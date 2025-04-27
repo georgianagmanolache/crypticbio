@@ -5,15 +5,17 @@ We present CrypticBio, the largest publicly available multimodal dataset of visu
 ## Data Preprocessing
 Before using this script, download the [metadata](https://huggingface.co/datasets/gmanolache/CrypticBio) from Hugging Face.
 
-**IMPORTANT!** Make sure to replace the `favicon.ico` under `static/images/` with one of your own, otherwise your favicon is going to be a dreambooth image of me.
+## Existing benchmarks
 
-## Components
-- Teaser video
-- Images Carousel
-- Youtube embedding
-- Video Carousel
-- PDF Poster
-- Bibtex citation
+| Name | URL | Metadata |
+| --- | --- | --- |
+| Amazon Parrots | [https://github.com/kim2429/AmazonParrots/tree/main/Images](https://github.com/kim2429/AmazonParrots/tree/main/Images) | - |
+| Squamata Lacertidae Podarcis | [https://tinyurl.com/ Podarcis-images](https://tinyurl.com/Podarcis-images) | - |
+| Chiroptera Rhinolophidae Rhinolophus | [https://zenodo.org/records/10613387](https://zenodo.org/records/10613387) | - |
+| Sea Turtles | not publicly available | - |
+| Bumble Bees | not publicly available | - |
+| Confounding Species | not publicly available | - |
+
 
 ## Tips:
 - The `index.html` file contains comments instructing you what to replace, you should follow these comments.
