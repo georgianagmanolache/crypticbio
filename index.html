@@ -250,6 +250,15 @@ By introducing <b>CrypticBio</b>, we aim to catalyze progress toward real-world-
       <h1 class="title is-4">Empirical Analysis</h1>
       <div class="content">
         <p>
+        The table belowreports the performance on various benchmarks. Generally, mixing scientific and common terminology yields best performance scores.
+        We find that fusing image and location embeddings improves performance on zero-shot image classification for cryptic species groups. 
+        </p>
+      </div>
+      <div class="image-container" style="text-align: center;">
+        <img src="static/images/results.png" alt="lifestages" style="width: 80%; height: auto;">
+        <p class="caption has-text-centered">
+          Zero-shot learning on various models and benchmarks. I / L / E refers to image / location / environmental features embeddings; AP refers to Amazon Parrots; SLP refers to Squamata Lacertidae Podarcis; CRR refers to Chiroptera Rhinolophidae Rhinolophus; CB-C refers to CrypticBio-Common; CB-CU refers to CrypticBio-CommonUnseen; CB-E refers to CrypticBio-Engendered; CB-I refers to CrypticBio-Invasive; WA refers to weighted average; BC refers to BioCLIP;
+BT-B refers to BioTrove-CLIP-BioCLIP; BT-O refers to BioTrove-CLIP-OpenAI; TB refers to TaxaBind. Location (L) and environmental features (E) are TaxaBind embeddings. All new benchmarks report zero-shot accuracy with mixed scientific and vernacular terminology.
         </p>
       </div>
     </div>
