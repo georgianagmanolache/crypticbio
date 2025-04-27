@@ -7,7 +7,7 @@ Before using this script, download the [metadata](https://huggingface.co/dataset
 
 ## Existing benchmarks
 
-| Name | URL | Metadata |
+| Name | Image URL | Metadata |
 | --- | --- | --- |
 | Amazon Parrots | [https://github.com/kim2429/AmazonParrots/tree/main/Images](https://github.com/kim2429/AmazonParrots/tree/main/Images) | - |
 | Squamata Lacertidae Podarcis | [https://tinyurl.com/ Podarcis-images](https://tinyurl.com/Podarcis-images) | - |
