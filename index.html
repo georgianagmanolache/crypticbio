@@ -240,7 +240,7 @@ By introducing <b>CrypticBio</b>, we aim to catalyze progress toward real-world-
       <div class="content">
         <p>
         <b>CrypticBio</b> consists of several benchmark datasets. We evaluate state-of-the-art CLIP-style models trained on biodiversity data using the scientific and vernacular terminology of species.  We use  <a href="https://huggingface.co/imageomics/bioclip"><b>BioCLIP</b></a>; <a href="https://huggingface.co/BGLab/BioTrove-CLIP"><b>BioTrove-CLIP</b></a>'s <b>BioCLIP</b> and <b>OpenAI</b> <code style="color: black;">ViT-B-16</code> fine-tuned variants; and <a href="https://huggingface.co/MVRL/taxabind-vit-b-16"><b>TaxaBind</b></a> as image-only baseline models.
-For multimodal learning, we add embeddings obtained from the image encoders to those obtained from <b>TaxaBind</b> location and environmental features encoders, which are then used for zero-shot classification.
+For multimodal learning, we add embeddings obtained from the image encoders to those obtained from <a href="https://huggingface.co/MVRL/taxabind-vit-b-16"><b>TaxaBind</b></a> location and environmental features encoders, which are then used for zero-shot classification.
         </p>
       </div>
     </div>
@@ -253,6 +253,13 @@ For multimodal learning, we add embeddings obtained from the image encoders to t
   <div class="hero-body" style="padding-bottom: 1rem;">
     <div class="container">
       <h2 class="title is-4">New Benchmarks</h2>
+      <div class="image-container" style="text-align: center;">
+        <img src="static/images/existing_benchmarks.png" alt="lifestages" style="width: 80%; height: auto;">
+        <p class="caption has-text-centered">
+          Existing benchmarks; our new benchmarks are described below
+        </p>
+      </div>
+      
       <div class="content">
         <p>
           From <b>CrypticBio</b>, we created four new benchmark datasets for fine-grained image classification: <b>CrypticBio-Common</b>, <b>CrypticBio-CommonUnseen</b>, <b>CrypticBio-Endangered</b>, and <b>CrypticBio-Invasive</b>.
@@ -277,12 +284,6 @@ We randomly select 100 samples from each invasive species cryptic group, filteri
         <img src="static/images/merged_birds_and_acacia.png" alt="lifestages" style="width: 80%; height: auto;">
         <p class="caption has-text-centered">
           Example images from <b>CrytpicBio</b> benchmarks: (left) <b>CrytpicBio-Endangered</b> <i>Calidris pygmaea</i> cryptic species group; (right) <b>CrytpicBio-Invasive</b> <i>Acacia mearnsii</i> cryptic species group.
-        </p>
-      </div>
-        <div class="image-container" style="text-align: center;">
-        <img src="static/images/existing_benchmarks.png" alt="lifestages" style="width: 80%; height: auto;">
-        <p class="caption has-text-centered">
-          Existing benchmarks; our new benchmarks are described above
         </p>
       </div>
     </div>
