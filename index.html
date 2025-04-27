@@ -197,9 +197,9 @@ By introducing <b>CrypticBio</b>, we aim to catalyze progress toward real-world-
       <h1 class="title is-3">Dataset Description</h1>
       <div class="content">
         <p>
-          The dataset is curated from research-grade observations provided by the Global Biodiversity Information Facility (GBIF), including validated data from iNaturalist and Observation.org.
+          The dataset is curated from research-grade observations provided by the <a href="https://www.gbif.org/">Global Biodiversity Information Facility (GBIF)</a>, including validated data from <a href="https://www.inaturalist.org/">iNaturalist</a> and <a href="https://observation.org/">Observation.org</a>.
           Images in <b>CrypticBio</b> are annotated with rich metadata including detailed taxonomic descriptions and observation context, enabling extensive filtering and analysis. 
-          We enrich species scientific names with <b>multicultural and multilingual species vernacular</b> naming practices from the iNaturalist Taxonomy Archive, to preserve ecological knowledge and increase cultural reach.
+          We enrich species scientific names with <b>multicultural and multilingual species vernacular</b> naming practices from the <a href="https://www.inaturalist.org/taxa/inaturalist-taxonomy.dwca.zip">iNaturalist Taxonomy Archive</a>, to preserve ecological knowledge and increase cultural reach.
           Additionally, we integrate <b>spatiotemporal modalities</b> which can then eventually be aligned in a multimodal CLIP-style embedding.
           Cryptic species groups for each species are organically derived from iNaturalist's record of <b>historical misidentifications</b>. 
         </p>
@@ -239,7 +239,7 @@ By introducing <b>CrypticBio</b>, we aim to catalyze progress toward real-world-
       <h1 class="title is-3">Models and Benchmaks</h1>
       <div class="content">
         <p>
-        <b>CrypticBio</b> consists of several benchmark datasets. We evaluate state-of-the-art CLIP-style models trained on biodiversity data using the scientific and vernacular terminology of species.  We use  <b>BioCLIP</b>; <b>BioTrove-CLIP</b>'s <b>BioCLIP</b> and <b>OpenAI</b> <code style="color: black;">ViT-B-16</code> fine-tuned variants; and <b>TaxaBind</b> as image-only baseline models.
+        <b>CrypticBio</b> consists of several benchmark datasets. We evaluate state-of-the-art CLIP-style models trained on biodiversity data using the scientific and vernacular terminology of species.  We use  <a href="https://huggingface.co/imageomics/bioclip"><b>BioCLIP</b></a>; <a href="https://huggingface.co/BGLab/BioTrove-CLIP"><b>BioTrove-CLIP</b></a>'s <b>BioCLIP</b> and <b>OpenAI</b> <code style="color: black;">ViT-B-16</code> fine-tuned variants; and <a href="https://huggingface.co/MVRL/taxabind-vit-b-16"><b>TaxaBind</b></a> as image-only baseline models.
 For multimodal learning, we add embeddings obtained from the image encoders to those obtained from <b>TaxaBind</b> location and environmental features encoders, which are then used for zero-shot classification.
         </p>
       </div>
