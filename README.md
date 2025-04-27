@@ -5,7 +5,11 @@ We present CrypticBio, the largest publicly available multimodal dataset of visu
 ## Data Preprocessing
 Before using this script, download the [metadata](https://huggingface.co/datasets/gmanolache/CrypticBio) from Hugging Face.
 
-## Existing benchmarks
+## Models
+
+We evaluate state-of-the-art CLIP-style models trained on biodiversity data using the scientific and vernacular terminology of species. We use [BioCLIP](https://huggingface.co/imageomics/bioclip); [BioTrove-CLIP](https://huggingface.co/BGLab/BioTrove-CLIP)'s BioCLIP ViT-B-16 and OpenAI ViT-B-16 fine-tuned variants; and [TaxaBind](https://huggingface.co/MVRL/taxabind-vit-b-16) as image-only baseline models. For multimodal learning, we add embeddings obtained from the image encoders to those obtained from TaxaBind location and environmental features encoders, which are then used for zero-shot classification. We collect from [WorldClim-2.1](https://www.worldclim.org/data/worldclim21.html) environmental features for each observation based on the location metadata, which are then passed through TaxaBind's environmental encoder. We benchmark on all English available vernacular terminology, and we use species scientific term when the vernacular terminology is missing.
+
+## Existing Benchmarks
 
 We report results on the following established benchmarks from prior scientific literature: [Amazon Parrots](https://github.com/kim2429/AmazonParrots/tree/main/Images), [Chiroptera Rhinolophidae Rhinolophus](https://zenodo.org/records/10613387), and [Squamata Lacertidae Podarcis](https://tinyurl.com/Podarcis-images). We also introduce four new benchmarks: CrytpitcBio-Common, CrypticBio-CommonUnseen, CrytpicBio-Endangered, and CrytpicBio-Invasive, avaiable in the [Hugging Face repo](https://huggingface.co/datasets/gmanolache/CrypticBio/tree/main).
 
