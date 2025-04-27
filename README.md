@@ -7,14 +7,18 @@ Before using this script, download the [metadata](https://huggingface.co/dataset
 
 ## Existing benchmarks
 
+We report results on the following established benchmarks from prior scientific literature: Amazon Parrots, Chiroptera Rhinolophidae Rhinolophus, and Squamata Lacertidae Podarcis. We also introduce four new benchmarks: CrytpitcBio-Common, CrypticBio-CommonUnseen, CrytpicBio-Endangered, and CrytpicBio-Invasive.
+
+Our package expects a valid path to each image to exist in its corresponding metadata file; therefore, metadata CSV paths must be updated before running each benchmark.
+
 | Name | Image URL | Metadata |
 | --- | --- | --- |
 | Amazon Parrots | [https://github.com/kim2429/AmazonParrots/tree/main/Images](https://github.com/kim2429/AmazonParrots/tree/main/Images) | - |
-| Squamata Lacertidae Podarcis | [https://tinyurl.com/ Podarcis-images](https://tinyurl.com/Podarcis-images) | - |
 | Chiroptera Rhinolophidae Rhinolophus | [https://zenodo.org/records/10613387](https://zenodo.org/records/10613387) | - |
-| Sea Turtles | not publicly available | - |
+| Squamata Lacertidae Podarcis | [https://tinyurl.com/ Podarcis-images](https://tinyurl.com/Podarcis-images) | - |
 | Bumble Bees | not publicly available | - |
 | Confounding Species | not publicly available | - |
+| Sea Turtles | not publicly available | - |
 
 
 ## Tips:
