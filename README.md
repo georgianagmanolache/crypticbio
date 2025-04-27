@@ -1,8 +1,11 @@
 # CrypticBio: A Large Multimodal Dataset for Visually Confusing Biodiversity
-We present <span style="font-variant: small-caps;">CrypticBio</span>, the largest publicly available multimodal dataset of visually confusing species groups, specifically curated to support the development of AI models in the context of biodiversity identification applications. Visually confusing or cryptic species are groups of two or more taxa that are nearly indistinguishable based on visual characteristics alone.
+We present CrypticBio, the largest publicly available multimodal dataset of visually confusing species groups, specifically curated to support the development of AI models in the context of biodiversity identification applications. Visually confusing or cryptic species are groups of two or more taxa that are nearly indistinguishable based on visual characteristics alone.
 
 
-Example project pages built using this template are:
+Before using this script, download the [metadata](https://huggingface.co/datasets/gmanolache/CrypticBio) from Hugging Face.
+
+
+We open source-data the data pipeline, CrypticBio-Curate, which allows for custom subsets curation.
 
 
 
