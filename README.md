@@ -13,7 +13,7 @@ We evaluate state-of-the-art CLIP-style models trained on biodiversity data usin
 | --- | --- | 
 | BioCLIP | [https://github.com/kim2429/AmazonParrots/tree/main/Images](https://huggingface.co/imageomics/bioclip) | 
 | BioTrove-CLIP | [https://huggingface.co/BGLab/BioTrove-CLIP](https://huggingface.co/BGLab/BioTrove-CLIP) | 
-| TaxaBind | [https://tinyurl.com/ Podarcis-images](https://huggingface.co/MVRL/taxabind-vit-b-16) | 
+| TaxaBind | [https://huggingface.co/MVRL/taxabind-vit-b-16](https://huggingface.co/MVRL/taxabind-vit-b-16) | 
 
 ## Existing Benchmarks
 
