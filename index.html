@@ -179,9 +179,7 @@
           We present <b>CrypticBio</b>, the largest publicly available multimodal dataset of visually confusing species groups, specifically curated to support the development of AI models in the context of biodiversity identification applications.
 Visually confusing or cryptic species are groups of two or more taxa that are nearly indistinguishable based on visual characteristics alone.
 Curated from real-world trends in species misidentification among community annotators of iNaturalist, <b>CrypticBio</b> contains 66K cryptic species groups spanning 64K species, represented in 170 million annotated images. Rich research-graded metadata annotations extending scientific, multicultural, and multilingual species terminology, hierarchical taxonomy, spatiotemporal context, and cryptic group species, further challenge the multimodal AI biodiversity research.
-
 To highlight the importance of the dataset, we benchmark a suite of state-of-the-art models across <b>CrypticBio</b> curated subsets of common, endangered, and invasive species, and we highlight the significant impact of multimodality in zero-shot learning for cryptic species groups.
-
 By introducing <b>CrypticBio</b>, we aim to catalyze progress toward real-world-ready biodiversity AI models capable of handling the nuanced challenges of species ambiguity.
 <b>CrypticBio</b> is publicly available, easily accessible and AI-ready.  
           </p>
@@ -199,7 +197,23 @@ By introducing <b>CrypticBio</b>, we aim to catalyze progress toward real-world-
       <h1 class="title is-3">Dataset Description</h1>
       <div class="content">
         <p>
-        
+          The dataset is curated from research-grade observations provided by the Global Biodiversity Information Facility (GBIF), including validated data from iNaturalist, a source of demonstrated 95%, and Observation.org, an expert exclusive data validation source.
+          Images in <b>CrypticBio</b> are annotated with rich metadata including detailed taxonomic descriptions and observation context, enabling extensive filtering and analysis. 
+          Every observation at species level includes species scientific terminology (i.e. Latin binomial), observation date, and observation geographical coordinates. Each observation is enriched with its corresponding six-tier taxonomic hierarchy, sourced from the GBIF Backbone Taxonomy.
+          We believe integrating <b>multicultural and multilingual species vernacular names</b> preserves ecological knowledge and equity, and increases inclusivity and cultural reach. 
+          We enrich species scientific names with naming practices listed in the iNaturalist Taxonomy Archive.
+          Spatiotemporal priori can offer meaningful insights into species ecological and distributional patterns. In our dataset we integrate <b>spatiotemporal modalities</b> which can then eventually be aligned in a multimodal embedding.
+          Cryptic species groups for each species are derived from iNaturalist's record of historical misidentifications. 
+          When an observation originally identified as species A is later reclassified as species B, species B is designated as a commonly misidentified counterpart of A. 
+          This data-driven cryptic species group curation reflects real-world trends in species misidentification among community annotators.
+        </p>
+        <p>
+        <div class="image-container" style="text-align: center;">
+        <img src="static/images/metadata.png" alt="lifestages" style="width: 80%; height: auto;">
+        <p class="caption has-text-centered">
+          Dataset metadata.  
+        </p>
+      </div>
         </p>
       </div>
     </div>
