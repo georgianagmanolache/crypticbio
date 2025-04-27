@@ -259,7 +259,18 @@ For multimodal learning, we add embeddings obtained from the image encoders to t
         </p>
 
         <p>
-          From <b>CrypticBio</b>, we created four new benchmark datasets for fine-grained image classification: <b>CrypticBio-Common</b>, <b>CrypticBio-CommonUnseen</b>, <b>CrypticBio-Endangered</b>, and <b>CrypticBio-Invasive</b>.
+          <b>CrypticBio-Common</b> We curate a cryptic species subset of a common species from each taxon <i>Arachnida</i>, <i>Aves</i>, <i>Insecta</i>, <i>Plantae</i>, <i>Fungi</i>, <i>Mollusca</i>, and <i>Reptilia</i>. We randomly select 100 samples from each species in a cryptic group where there are more than 150 observation per species, thus, balancing.
+        </p>
+        <p>
+          <b>CrypticBio-CommonUnseen</b> To assess zero-shot performance on common species from <b>CrypticBio-Common</b> not encountered during training of state-of-the-art models, we specifically curate a subset spanning data from 01-09-2024 to 01-04-2025.  We randomly select 100 samples from each species in a cryptic group where there are more than 150 observation per species.
+        </p>
+        <p>
+          <b>CrypticBio-Endangered</b> We propose a cryptic species subset of endangered species according to global <a href="https://www.iucnredlist.org/">IUCN Red List</a>. We randomly select 30 samples from Arachnida, Fungi, Insecta, Mollusca, and Reptilia taxa and corresponding cryptic group, filtering out taxa where there are less than 150 observation.
+        </p>
+        <p>
+          <b>CrypticBio-Invasive</b> We also propose a cryptic species subset of invasive alien species (IAS) according to global 
+the <a href="https://www.iucngisd.org/gisd/">Global Invasive Species Database (GISD)</a>. IAS are a significant concern for biodiversity as their records appear to be exponentially rising across the Earth. Thus, identifying invasive species in cryptic groups is essential in biodiversity.
+We randomly select 100 samples from each invasive species cryptic group, filtering out taxa where there are less than 150 observation.
         </p>
       </div>
       <div class="image-container" style="text-align: center;">
