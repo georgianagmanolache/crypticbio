@@ -266,15 +266,15 @@ By introducing <b>CrypticBio</b>, we aim to catalyze progress toward real-world-
       <h1 class="title is-4">Empirical Analysis</h1>
       <div class="content">
         <p>
-        The table belowreports the performance on various benchmarks. Generally, mixing scientific and common terminology yields best performance scores.
+        The table below reports the top-1 zero-shot accuracy performance on various benchmarks. We include a 95% confidence intervals for all reported metrics, calculated using binomial proportion confidence interval method (denoted as &pm;). Generally, mixing scientific and common terminology yields best performance scores.
         We find that fusing image and location embeddings improves performance on zero-shot image classification for cryptic species groups. 
         </p>
       </div>
       <div class="image-container" style="text-align: center;">
         <img src="static/images/results.png" alt="lifestages" style="width: 80%; height: auto;">
         <p class="caption has-text-centered">
-          Zero-shot learning on various models and benchmarks. I / L / E refers to image / location / environmental features embeddings; AP refers to Amazon Parrots; SLP refers to Squamata Lacertidae Podarcis; CRR refers to Chiroptera Rhinolophidae Rhinolophus; CB-C refers to CrypticBio-Common; CB-CU refers to CrypticBio-CommonUnseen; CB-E refers to CrypticBio-Engendered; CB-I refers to CrypticBio-Invasive; WA refers to weighted average; BC refers to BioCLIP;
-BT-B refers to BioTrove-CLIP-BioCLIP; BT-O refers to BioTrove-CLIP-OpenAI; TB refers to TaxaBind. Location (L) and environmental features (E) are TaxaBind embeddings. All new benchmarks report zero-shot accuracy with mixed scientific and vernacular terminology.
+          Zero-shot learning on various models and benchmarks. I / L / E refers to image / location / environmental features embeddings; <b>AP</b> refers to Amazon Parrots; <b>SLP</b> refers to <b>Squamata Lacertidae Podarcis</b>; <b>CRR</b> refers to <b>Chiroptera Rhinolophidae Rhinolophus</b>; <b>CB-C</b> refers to <b>CrypticBio-Common</b>; <b>CB-CU</b> refers to <b>CrypticBio-CommonUnseen</b>; <b>CB-E</b> refers to <b>CrypticBio-Engendered</b>; <b>CB-I</b> refers to <b>CrypticBio-Invasive</b>; <b>WA</b> refers to weighted average; <b>BC</b> refers to <b>BioCLIP</b>;
+<b>BT-B</b> refers to <b>BioTrove-CLIP-BioCLIP</b>; <b>BT-O</b> refers to <b>BioTrove-CLIP-OpenAI</b>; <b>TB</b> refers to <b>TaxaBind</b>. Location (L) and environmental features (E) are TaxaBind embeddings. All new benchmarks report zero-shot accuracy with mixed scientific and vernacular terminology.
         </p>
       </div>
     </div>
