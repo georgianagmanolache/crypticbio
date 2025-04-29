@@ -202,24 +202,34 @@ challenges of species ambiguity.
         <p>
           The dataset is curated from research-grade observations provided by the <a href="https://www.gbif.org/">Global Biodiversity Information Facility (GBIF)</a>, including validated data from <a href="https://www.inaturalist.org/">iNaturalist</a> and <a href="https://observation.org/">Observation.org</a>.
           Images in <b>CrypticBio</b> are annotated with rich metadata including detailed taxonomic descriptions and observation context, enabling extensive filtering and analysis. 
-          We enrich species scientific names with <b>multicultural and multilingual species vernacular</b> naming practices from the <a href="https://www.inaturalist.org/taxa/inaturalist-taxonomy.dwca.zip">iNaturalist Taxonomy Archive</a>, to preserve ecological knowledge and increase cultural reach.
-          Additionally, we integrate <b>spatiotemporal modalities</b> which can then eventually be aligned in a multimodal CLIP-style embedding.
-          Cryptic species groups for each species are organically derived from iNaturalist's record of <b>historical misidentifications</b>. 
+        </p>
+
+        <p>
         <div class="image-container" style="text-align: center;">
         <img src="static/images/metadata.png" style="width: 80%; height: auto;">
         </div>
+        <p class="caption has-text-centered">   
+          Cryptic species groups for each species are organically derived from iNaturalist's record of <b>historical misidentifications</b>. 
+          We include species scientific names with <b>multicultural and multilingual species vernacular</b> naming practices from the <a href="https://www.inaturalist.org/taxa/inaturalist-taxonomy.dwca.zip">iNaturalist Taxonomy Archive</a>, to preserve ecological knowledge and increase cultural reach.
+        </p>
         </p>
 
         <p>
         <div class="image-container" style="text-align: center;">
         <img src="static/images/seasonality_distribution.png" style="width: 80%; height: auto;">
+        </div>
+        </p>
+          
+         <p>
+        <div class="image-container" style="text-align: center;">
+        <img src="static/images/map_species_density_grouped.png" style="width: 80%; height: auto;">
         <p class="caption has-text-centered">
-          We integrate spatiotemporal context as an additional modality which can then eventually be aligned with species image-text embedding as shown in  <a href="https://huggingface.co/nielsr/imagebind-huge">ImageBind</a> and <a href="https://huggingface.co/MVRL/taxabind-vit-b-16">TaxaBind</a>.
+          Spatiotemporal context is preserved as an additional modality which can then eventually be aligned with species image-text embedding as shown in  <a href="https://huggingface.co/nielsr/imagebind-huge">ImageBind</a> and <a href="https://huggingface.co/MVRL/taxabind-vit-b-16">TaxaBind</a>.
         </p>
         </div>
         </p>
 
-         <p>
+        <p>
         <div class="image-container" style="text-align: center;">
         <img src="static/images/map_species_density_grouped.png" style="width: 80%; height: auto;">
         <p class="caption has-text-centered">
@@ -227,6 +237,7 @@ challenges of species ambiguity.
         </p>
         </div>
         </p>
+        
         
       </div>
     </div>
@@ -274,9 +285,9 @@ For multimodal learning, we add embeddings obtained from the image encoders to t
     <div class="container">
       <h2 class="title is-4">New Benchmarks</h2>
       <div class="image-container" style="text-align: center;">
-        <img src="static/images/existing_benchmarks.png" alt="lifestages" style="width: 80%; height: auto;">
+        <img src="static/images/existing_benchmarks.png" style="width: 80%; height: auto;">
         <p class="caption has-text-centered">
-          Table 2: Existing benchmarks; our new benchmarks are described below
+        Existing benchmarks; our new benchmarks are described below
         </p>
       </div>
       
@@ -301,7 +312,7 @@ We randomly select 100 samples from each invasive species cryptic group, filteri
         </p>
       </div>
       <div class="image-container" style="text-align: center;">
-        <img src="static/images/merged_birds_and_acacia.png" alt="lifestages" style="width: 80%; height: auto;">
+        <img src="static/images/merged_birds_and_acacia.png" style="width: 80%; height: auto;">
         <p class="caption has-text-centered">
           Example images from <b>CrytpicBio</b> benchmarks: (left) <b>CrytpicBio-Endangered</b> <i>Calidris pygmaea</i> cryptic species group; (right) <b>CrytpicBio-Invasive</b> <i>Acacia mearnsii</i> cryptic species group.
         </p>
@@ -323,9 +334,9 @@ We randomly select 100 samples from each invasive species cryptic group, filteri
         </p>
       </div>
       <div class="image-container" style="text-align: center;">
-        <img src="static/images/results.png" alt="lifestages" style="width: 80%; height: auto;">
+        <img src="static/images/results.png" style="width: 80%; height: auto;">
         <p class="caption has-text-centered">
-          Table 3: Zero-shot learning on various models and benchmarks. I / L / E refers to image / location / environmental features embeddings; <b>AP</b> refers to Amazon Parrots; <b>SLP</b> refers to <b>Squamata Lacertidae Podarcis</b>; <b>CRR</b> refers to <b>Chiroptera Rhinolophidae Rhinolophus</b>; <b>CB-C</b> refers to <b>CrypticBio-Common</b>; <b>CB-CU</b> refers to <b>CrypticBio-CommonUnseen</b>; <b>CB-E</b> refers to <b>CrypticBio-Engendered</b>; <b>CB-I</b> refers to <b>CrypticBio-Invasive</b>; <b>WA</b> refers to weighted average; <b>BC</b> refers to <b>BioCLIP</b>;
+         Zero-shot learning on various models and benchmarks. I / L / E refers to image / location / environmental features embeddings; <b>AP</b> refers to Amazon Parrots; <b>SLP</b> refers to <b>Squamata Lacertidae Podarcis</b>; <b>CRR</b> refers to <b>Chiroptera Rhinolophidae Rhinolophus</b>; <b>CB-C</b> refers to <b>CrypticBio-Common</b>; <b>CB-CU</b> refers to <b>CrypticBio-CommonUnseen</b>; <b>CB-E</b> refers to <b>CrypticBio-Engendered</b>; <b>CB-I</b> refers to <b>CrypticBio-Invasive</b>; <b>WA</b> refers to weighted average; <b>BC</b> refers to <b>BioCLIP</b>;
 <b>BT-B</b> refers to <b>BioTrove-CLIP-BioCLIP</b>; <b>BT-O</b> refers to <b>BioTrove-CLIP-OpenAI</b>; <b>TB</b> refers to <b>TaxaBind</b>. Location (L) and environmental features (E) are TaxaBind embeddings. All new benchmarks report zero-shot accuracy with mixed scientific and vernacular terminology.
         </p>
       </div>
