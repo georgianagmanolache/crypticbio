@@ -145,9 +145,9 @@
        <p>
         <div class="image-container" style="text-align: center;">
         <img src="static/images/cryptic_sample.png" alt="lifestages" style="width: 80%; height: auto;">
-        <p class="caption has-text-centered">
+<!--         <p class="caption has-text-centered">
             Figure 1: Examples of cryptic species groups.
-        </p>
+        </p> -->
         </div>
       </p>
       <p>
@@ -198,18 +198,14 @@ challenges of species ambiguity.
     <div class="container">
       <h1 class="title is-3">Dataset Description</h1>
       <div class="content">
+        
         <p>
           The dataset is curated from research-grade observations provided by the <a href="https://www.gbif.org/">Global Biodiversity Information Facility (GBIF)</a>, including validated data from <a href="https://www.inaturalist.org/">iNaturalist</a> and <a href="https://observation.org/">Observation.org</a>.
           Images in <b>CrypticBio</b> are annotated with rich metadata including detailed taxonomic descriptions and observation context, enabling extensive filtering and analysis. 
           We enrich species scientific names with <b>multicultural and multilingual species vernacular</b> naming practices from the <a href="https://www.inaturalist.org/taxa/inaturalist-taxonomy.dwca.zip">iNaturalist Taxonomy Archive</a>, to preserve ecological knowledge and increase cultural reach.
           Additionally, we integrate <b>spatiotemporal modalities</b> which can then eventually be aligned in a multimodal CLIP-style embedding.
           Cryptic species groups for each species are organically derived from iNaturalist's record of <b>historical misidentifications</b>. 
-        </p>
-        <p>
         <div class="image-container" style="text-align: center;">
-        <p class="caption has-text-centered">
-        Table 1: Dataset metadata.  
-        </p>
         <img src="static/images/metadata.png" style="width: 80%; height: auto;">
         </div>
         </p>
@@ -218,7 +214,7 @@ challenges of species ambiguity.
         <div class="image-container" style="text-align: center;">
         <img src="static/images/seasonality_distribution.png" style="width: 80%; height: auto;">
         <p class="caption has-text-centered">
-          Figure 2: Stacked seasonality distribution of <b>CrypticBio</b> data.  
+          We integrate spatiotemporal context as an additional modality which can then eventually be aligned with species image-text embedding as shown in  <a href="https://huggingface.co/nielsr/imagebind-huge">ImageBind</a> and <a href="https://huggingface.co/MVRL/taxabind-vit-b-16">TaxaBind</a>.
         </p>
         </div>
         </p>
@@ -227,10 +223,11 @@ challenges of species ambiguity.
         <div class="image-container" style="text-align: center;">
         <img src="static/images/map_species_density_grouped.png" style="width: 80%; height: auto;">
         <p class="caption has-text-centered">
-          Figure 3: Geographical distribution of <b>CrypticBio</b> data.  
+          We hypothesize that the integration of spatiotemporal context will provide complementary cues beyond visual appearance alone and ultimately enhance the identification accuracy of cryptic species.
         </p>
         </div>
         </p>
+        
       </div>
     </div>
   </div>
