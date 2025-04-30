@@ -74,7 +74,8 @@
 
                   <div class="column has-text-centered">
                     <div class="publication-links">
-                         <!-- Arxiv PDF link -->
+                      
+                      <!-- Arxiv PDF link -->
                       <span class="link-block">
                         <a href="https://arxiv.org/pdf/<ARXIV PAPER ID>.pdf" target="_blank"
                         class="external-link button is-normal is-rounded is-dark">
@@ -107,18 +108,6 @@
                   </a>
                 </span>
 
-                <!-- ArXiv abstract Link -->
-<!--                       
-                <span class="link-block">
-                  <a href="https://arxiv.org/abs/<ARXIV PAPER ID>" target="_blank"
-                  class="external-link button is-normal is-rounded is-dark">
-                  <span class="icon">
-                    <i class="ai ai-arxiv"></i>
-                  </span>
-                  <span>arXiv</span>
-                </a>
-              </span>
- -->
               <span class="link-block">
                   <a href="https://huggingface.co/datasets/gmanolache/CrypticBio" target="_blank"
                     class="external-link button is-normal is-rounded is-dark">
@@ -169,19 +158,23 @@
         <h2 class="title is-3">Abstract</h2>
         <div class="content has-text-justified">
           <p>
-          We present <b>CrypticBio</b>, the largest publicly available multimodal dataset of visually confusing species groups, 
-          specifically curated to support the development of AI models in the context of biodiversity identification applications.
-          Visually confusing or cryptic species are groups of two or more taxa that are nearly indistinguishable based on visual characteristics alone.
-          Existing datasets that directly address the morphological confusion of cryptic species are small, targeting only a single taxon. 
-          Thus, the challenge of accurately identifying such subtle differences in a wide range of taxa remains to be investigated.
-          Curated from real-world trends in species misidentification among community annotators of iNaturalist, <b>CrypticBio</b> 
-          contains 52K cryptic species groups spanning 67K species, represented in 166 million annotated images. Rich research-graded metadata 
-          annotations extending scientific, multicultural, and multilingual species terminology, hierarchical taxonomy, spatiotemporal context, and 
-          cryptic group species, further challenge the multimodal AI biodiversity research.
-          To highlight the importance of the dataset, we benchmark a suite of state-of-the-art models across <b>CrypticBio</b> curated subsets of common, 
-          endangered, and invasive species, and we highlight the significant impact of multimodality in zero-shot learning for cryptic species groups.
-          By introducing <b>CrypticBio</b>, we aim to catalyze progress toward real-world-ready biodiversity AI models capable of handling the nuanced 
-          challenges of species ambiguity. <b>CrypticBio</b> is publicly available, easily accessible and AI-ready.  
+            We present <b>CrypticBio</b>, the largest publicly available multimodal dataset of visually 
+            confusing species groups, specifically curated to support the development of AI models in the 
+            context of biodiversity identification applications. Visually confusing or cryptic species are 
+            groups of two or more taxa that are nearly indistinguishable based on visual characteristics alone. 
+            Significant existing work focuses on taxa identification holistically. Datasets that directly address 
+            the morphological confusion of cryptic species are small, handpicked, and target only a single taxon. 
+            Thus, the challenge of identifying such subtle differences in a wide range of taxa remains to be investigated. 
+            Curated from real-world trends in species misidentification among community annotators of iNaturalist, 
+            <b>CrypticBio</n> contains 52K cryptic groups spanning 67K species, represented in 166 million images. 
+            Rich research-graded metadata annotations — including scientific, multicultural, and multilingual species 
+            terminology, hierarchical taxonomy, spatiotemporal context, and cryptic group species — 
+            further challenge the multimodal AI biodiversity research. To highlight the importance of the dataset, 
+            we benchmark a suite of state-of-the-art models across <b>CrypticBio</b> curated subsets of common, 
+            unseen, endangered, and invasive species, demonstrating the substantial impact of spatiotemporal 
+            context on zero-shot learning for cryptic species. By introducing <b>CrypticBio</b>, we aim to 
+            catalyze progress toward real-world-ready biodiversity AI models capable of handling the nuanced 
+            challenges of species ambiguity.
           </p>
         </div>
       </div>
@@ -211,9 +204,11 @@
         <img src="static/images/metadata.png" style="width: 50%; height: auto;">
         </div>
         <p class="caption has-text-centered">   
-          Cryptic species groups for each species are organically derived from iNaturalist's record of <b>historical misidentifications</b>. 
+          Cryptic species groups for each species are organically derived from iNaturalist's record of 
+          <b>historical misidentifications</b>. 
           We include species scientific names with <b>multicultural and multilingual species vernacular</b> 
-          naming practices from the <a href="https://www.inaturalist.org/taxa/inaturalist-taxonomy.dwca.zip">iNaturalist Taxonomy Archive</a>,
+          naming practices from the 
+          <a href="https://www.inaturalist.org/taxa/inaturalist-taxonomy.dwca.zip">iNaturalist Taxonomy Archive</a>,
           to preserve ecological knowledge and increase cultural reach.
         </p>
         </p>
@@ -230,7 +225,6 @@
         <p class="caption has-text-centered">
           Spatiotemporal context is included as an additional modality which can then eventually be 
           aligned with species image-text embedding as shown in  
-          <a href="https://huggingface.co/nielsr/imagebind-huge">ImageBind</a> and 
           <a href="https://huggingface.co/MVRL/taxabind-vit-b-16">TaxaBind</a>.
         </p>
         </div>
@@ -245,7 +239,6 @@
         </p>
         </div>
         </p>
-        
         
       </div>
     </div>
