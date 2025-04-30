@@ -144,16 +144,15 @@
     <div class="hero-body">
        <p>
         <div class="image-container" style="text-align: center;">
-        <img src="static/images/cryptic_sample.png" alt="lifestages" style="width: 80%; height: auto;">
-<!--         <p class="caption has-text-centered">
-            Figure 1: Examples of cryptic species groups.
-        </p> -->
+        <img src="static/images/cryptic_sample.png" style="width: 80%; height: auto;">
         </div>
       </p>
       <p>
           Cryptic species are groups of two or more species that are nearly indistinguishable based on visual characteristics alone.
-          State-of-the-art AI-ready biodiversity datasets <a href="https://huggingface.co/datasets/imageomics/TreeOfLife-10M">TreeOfLife-10M</a>, <a href="https://huggingface.co/datasets/BGLab/BioTrove">BioTrove</a>, <a href="https://huggingface.co/datasets/MVRL/TaxaBench-8k">TaxaBind-8K</a> focus on taxa identification holistically.     
-          Benchmark datasets that directly address the morphological confusion of groups of two or more species are significantly smaller, targeting only a single taxon.
+          State-of-the-art AI-ready biodiversity datasets <a href="https://huggingface.co/datasets/imageomics/TreeOfLife-10M">TreeOfLife-10M</a>, 
+          <a href="https://huggingface.co/datasets/BGLab/BioTrove">BioTrove</a>, <a href="https://huggingface.co/datasets/MVRL/TaxaBench-8k">TaxaBind-8K</a> 
+          focus on taxa identification holistically. Benchmark datasets that directly address the morphological confusion of groups of 
+          two or more species are significantly smaller, targeting only a single taxon.
           Thus, the challenge of accurately identifying such subtle differences in a wide range of taxa remains to be investigated.
       </p>
       
@@ -171,19 +170,18 @@
         <div class="content has-text-justified">
           <p>
           We present <b>CrypticBio</b>, the largest publicly available multimodal dataset of visually confusing species groups, 
-specifically curated to support the development of AI models in the context of biodiversity identification applications.
-Visually confusing or cryptic species are groups of two or more taxa that are nearly indistinguishable based on visual characteristics alone.
-Existing datasets that directly address the morphological confusion of cryptic species are small, targeting only a single taxon. 
-Thus, the challenge of accurately identifying such subtle differences in a wide range of taxa remains to be investigated.
-Curated from real-world trends in species misidentification among community annotators of iNaturalist, <b>CrypticBio</b> 
-contains 52K cryptic species groups spanning 67K species, represented in 166 million annotated images. Rich research-graded metadata 
-annotations extending scientific, multicultural, and multilingual species terminology, hierarchical taxonomy, spatiotemporal context, and 
-cryptic group species, further challenge the multimodal AI biodiversity research.
-To highlight the importance of the dataset, we benchmark a suite of state-of-the-art models across <b>CrypticBio</b> curated subsets of common, 
-endangered, and invasive species, and we highlight the significant impact of multimodality in zero-shot learning for cryptic species groups.
-By introducing <b>CrypticBio</b>, we aim to catalyze progress toward real-world-ready biodiversity AI models capable of handling the nuanced 
-challenges of species ambiguity.
-<b>CrypticBio</b> is publicly available, easily accessible and AI-ready.  
+          specifically curated to support the development of AI models in the context of biodiversity identification applications.
+          Visually confusing or cryptic species are groups of two or more taxa that are nearly indistinguishable based on visual characteristics alone.
+          Existing datasets that directly address the morphological confusion of cryptic species are small, targeting only a single taxon. 
+          Thus, the challenge of accurately identifying such subtle differences in a wide range of taxa remains to be investigated.
+          Curated from real-world trends in species misidentification among community annotators of iNaturalist, <b>CrypticBio</b> 
+          contains 52K cryptic species groups spanning 67K species, represented in 166 million annotated images. Rich research-graded metadata 
+          annotations extending scientific, multicultural, and multilingual species terminology, hierarchical taxonomy, spatiotemporal context, and 
+          cryptic group species, further challenge the multimodal AI biodiversity research.
+          To highlight the importance of the dataset, we benchmark a suite of state-of-the-art models across <b>CrypticBio</b> curated subsets of common, 
+          endangered, and invasive species, and we highlight the significant impact of multimodality in zero-shot learning for cryptic species groups.
+          By introducing <b>CrypticBio</b>, we aim to catalyze progress toward real-world-ready biodiversity AI models capable of handling the nuanced 
+          challenges of species ambiguity. <b>CrypticBio</b> is publicly available, easily accessible and AI-ready.  
           </p>
         </div>
       </div>
@@ -200,31 +198,40 @@ challenges of species ambiguity.
       <div class="content">
         
         <p>
-          The dataset is curated from research-grade observations provided by the <a href="https://www.gbif.org/">Global Biodiversity Information Facility (GBIF)</a>, including validated data from <a href="https://www.inaturalist.org/">iNaturalist</a> and <a href="https://observation.org/">Observation.org</a>.
-          Images in <b>CrypticBio</b> are annotated with rich metadata including detailed taxonomic descriptions and observation context, enabling extensive filtering and analysis. 
+          The dataset is curated from research-grade observations provided by the 
+          <a href="https://www.gbif.org/">Global Biodiversity Information Facility (GBIF)</a>,
+          including validated data from <a href="https://www.inaturalist.org/">iNaturalist</a> 
+          and <a href="https://observation.org/">Observation.org</a>.
+          Images in <b>CrypticBio</b> are annotated with rich metadata including detailed 
+          taxonomic descriptions and observation context, enabling extensive filtering and analysis. 
         </p>
 
         <p>
         <div class="image-container" style="text-align: center;">
-        <img src="static/images/metadata.png" style="width: 80%; height: auto;">
+        <img src="static/images/metadata.png" style="width: 70%; height: auto;">
         </div>
         <p class="caption has-text-centered">   
           Cryptic species groups for each species are organically derived from iNaturalist's record of <b>historical misidentifications</b>. 
-          We include species scientific names with <b>multicultural and multilingual species vernacular</b> naming practices from the <a href="https://www.inaturalist.org/taxa/inaturalist-taxonomy.dwca.zip">iNaturalist Taxonomy Archive</a>, to preserve ecological knowledge and increase cultural reach.
+          We include species scientific names with <b>multicultural and multilingual species vernacular</b> 
+          naming practices from the <a href="https://www.inaturalist.org/taxa/inaturalist-taxonomy.dwca.zip">iNaturalist Taxonomy Archive</a>,
+          to preserve ecological knowledge and increase cultural reach.
         </p>
         </p>
 
         <p>
         <div class="image-container" style="text-align: center;">
-        <img src="static/images/seasonality_distribution.png" style="width: 80%; height: auto;">
+        <img src="static/images/seasonality_distribution.png" style="width: 70%; height: auto;">
         </div>
         </p>
           
          <p>
         <div class="image-container" style="text-align: center;">
-        <img src="static/images/map_species_density_grouped.png" style="width: 80%; height: auto;">
+        <img src="static/images/map_species_density_grouped.png" style="width: 70%; height: auto;">
         <p class="caption has-text-centered">
-          Spatiotemporal context is included as an additional modality which can then eventually be aligned with species image-text embedding as shown in  <a href="https://huggingface.co/nielsr/imagebind-huge">ImageBind</a> and <a href="https://huggingface.co/MVRL/taxabind-vit-b-16">TaxaBind</a>.
+          Spatiotemporal context is included as an additional modality which can then eventually be 
+          aligned with species image-text embedding as shown in  
+          <a href="https://huggingface.co/nielsr/imagebind-huge">ImageBind</a> and 
+          <a href="https://huggingface.co/MVRL/taxabind-vit-b-16">TaxaBind</a>.
         </p>
         </div>
         </p>
@@ -233,7 +240,8 @@ challenges of species ambiguity.
         <div class="image-container" style="text-align: center;">
         <img src="static/images/similar_georgraphical_distribution.png" style="width: 80%; height: auto;">
         <p class="caption has-text-centered">
-          We hypothesize that the integration of spatiotemporal context will provide complementary cues beyond visual appearance alone and ultimately enhance the identification accuracy of cryptic species.
+          We hypothesize that the integration of spatiotemporal context will provide complementary cues 
+          beyond visual appearance alone and ultimately enhance the identification accuracy of cryptic species.
         </p>
         </div>
         </p>
@@ -267,8 +275,13 @@ challenges of species ambiguity.
       <h1 class="title is-3">Models and Benchmaks</h1>
       <div class="content">
         <p>
-        <b>CrypticBio</b> consists of several benchmark datasets. We evaluate state-of-the-art CLIP-style models trained on biodiversity data using the scientific and vernacular terminology of species.  We use <b>BioCLIP</b>; <b>BioTrove-CLIP</b>'s <b>BioCLIP</b> and <b>OpenAI</b> <code style="color: black;">ViT-B-16</code> fine-tuned variants; and <b>TaxaBind</b> as image-only baseline models.
-For multimodal learning, we add embeddings obtained from the image encoders to those obtained from <b>TaxaBind</b> location and environmental features encoders, which are then used for zero-shot classification.
+          <b>CrypticBio</b> consists of several benchmark datasets. We evaluate state-of-the-art 
+          CLIP-style models trained on biodiversity data using the scientific and vernacular 
+          terminology of species.  We use <b>BioCLIP</b>; <b>BioTrove-CLIP</b>'s <b>BioCLIP</b> 
+          and <b>OpenAI</b> <code style="color: black;">ViT-B-16</code> fine-tuned variants; 
+          and <b>TaxaBind</b> as image-only baseline models. For multimodal learning, we add 
+          embeddings obtained from the image encoders to those obtained from <b>TaxaBind</b> 
+          location and environmental features encoders, which are then used for zero-shot classification.
         </p>
         <p><b>BioCLIP</b> <a href="https://huggingface.co/imageomics/bioclip">https://huggingface.co/imageomics/bioclip</a></p>
         <p><b>BioTrove-CLIP</b> <a href="https://huggingface.co/BGLab/BioTrove-CLIP">https://huggingface.co/BGLab/BioTrove-CLIP</a></p>
@@ -293,28 +306,46 @@ For multimodal learning, we add embeddings obtained from the image encoders to t
       
       <div class="content">
         <p>
-          From <b>CrypticBio</b>, we created four new benchmark datasets for fine-grained image classification: <b>CrypticBio-Common</b>, <b>CrypticBio-CommonUnseen</b>, <b>CrypticBio-Endangered</b>, and <b>CrypticBio-Invasive</b>.
+          From <b>CrypticBio</b>, we created four new benchmark datasets for fine-grained image 
+          classification: <b>CrypticBio-Common</b>, <b>CrypticBio-CommonUnseen</b>, <b>CrypticBio-Endangered</b>, 
+          and <b>CrypticBio-Invasive</b>.
         </p>
 
         <p>
-          <b>CrypticBio-Common</b> We curate a cryptic species subset of a common species from each taxon <i>Arachnida</i>, <i>Aves</i>, <i>Insecta</i>, <i>Plantae</i>, <i>Fungi</i>, <i>Mollusca</i>, and <i>Reptilia</i>. We randomly select 100 samples from each species in a cryptic group where there are more than 150 observation per species, thus, balancing.
+          <b>CrypticBio-Common</b> We curate a cryptic species subset of a common species from each taxon
+          <i>Arachnida</i>, <i>Aves</i>, <i>Insecta</i>, <i>Plantae</i>, <i>Fungi</i>, <i>Mollusca</i>,
+          and <i>Reptilia</i> spanning <code style="color: black;">n=158</code>. We randomly select 100 samples from each species in a cryptic group
+          where there are more than 150 observation per species, spanning <code style="color: black;">n=158</code>.
         </p>
         <p>
-          <b>CrypticBio-CommonUnseen</b> To assess zero-shot performance on common species from <b>CrypticBio-Common</b> not encountered during training of state-of-the-art models, we specifically curate a subset spanning data from 01-09-2024 to 01-04-2025.  We randomly select 100 samples from each species in a cryptic group where there are more than 150 observation per species.
+          <b>CrypticBio-CommonUnseen</b> To assess zero-shot performance on common species from 
+          <b>CrypticBio-Common</b> not encountered during training of state-of-the-art models, we 
+          specifically curate a subset spanning data from 01-09-2024 to 01-04-2025.  We randomly 
+          select 100 samples from each species in a cryptic group where there are more than 150 observation per species, 
+          spanning <code style="color: black;">n=133</code> species.
         </p>
         <p>
-          <b>CrypticBio-Endangered</b> We propose a cryptic species subset of endangered species according to global <a href="https://www.iucnredlist.org/">IUCN Red List</a>. We randomly select 30 samples from Arachnida, Fungi, Insecta, Mollusca, and Reptilia taxa and corresponding cryptic group, filtering out taxa where there are less than 150 observation.
+          <b>CrypticBio-Endangered</b> We propose a cryptic species subset of endangered species according to 
+          global <a href="https://www.iucnredlist.org/">IUCN Red List</a>. We randomly select 30 samples 
+          from Arachnida, Fungi, Insecta, Mollusca, and Reptilia taxa and corresponding cryptic group, spanning 
+          <code style="color: black;">n=37</code> species,
+          filtering out taxa where there are less than 150 observation.
         </p>
         <p>
           <b>CrypticBio-Invasive</b> We also propose a cryptic species subset of invasive alien species (IAS) according to global 
-the <a href="https://www.iucngisd.org/gisd/">Global Invasive Species Database (GISD)</a>. IAS are a significant concern for biodiversity as their records appear to be exponentially rising across the Earth. Thus, identifying invasive species in cryptic groups is essential in biodiversity.
-We randomly select 100 samples from each invasive species cryptic group, filtering out taxa where there are less than 150 observation.
+          the <a href="https://www.iucngisd.org/gisd/">Global Invasive Species Database (GISD)</a>. 
+          IAS are a significant concern for biodiversity as their records appear to be exponentially 
+          rising across the Earth. We randomly select 100 samples from each invasive species cryptic group, spanning 
+          <code style="color: black;">n=72</code> species, filtering out taxa where there are less than 150 observation.
         </p>
       </div>
+      
       <div class="image-container" style="text-align: center;">
-        <img src="static/images/merged_birds_and_acacia.png" style="width: 80%; height: auto;">
+        <img src="static/images/merged_birds_and_acacia.png" style="width: 70%; height: auto;">
         <p class="caption has-text-centered">
-          Example images from <b>CrytpicBio</b> benchmarks: (left) <b>CrytpicBio-Endangered</b> <i>Calidris pygmaea</i> cryptic species group; (right) <b>CrytpicBio-Invasive</b> <i>Acacia mearnsii</i> cryptic species group.
+          Example images from <b>CrytpicBio</b> benchmarks: (left) <b>CrytpicBio-Endangered</b> 
+          <i>Calidris pygmaea</i> cryptic species group; (right) <b>CrytpicBio-Invasive</b> 
+          <i>Acacia mearnsii</i> cryptic species group.
         </p>
       </div>
     </div>
@@ -329,15 +360,24 @@ We randomly select 100 samples from each invasive species cryptic group, filteri
       <h1 class="title is-4">Empirical Analysis</h1>
       <div class="content">
         <p>
-        The table below reports the top-1 zero-shot accuracy performance on various benchmarks. We include a 95% confidence intervals for all reported metrics, calculated using binomial proportion confidence interval method (denoted as &pm;). Generally, mixing scientific and common terminology yields best performance scores.
-        We find that fusing image and location embeddings improves performance on zero-shot image classification for cryptic species groups. 
+          The table below reports the top-1 zero-shot accuracy performance on various benchmarks. 
+          We include a 95% confidence intervals for all reported metrics, calculated using binomial 
+          proportion confidence interval method (denoted as &pm;). Generally, mixing scientific and 
+          common terminology yields best performance scores. We find that fusing image and 
+          location embeddings improves performance on zero-shot image classification for cryptic species groups. 
         </p>
       </div>
       <div class="image-container" style="text-align: center;">
-        <img src="static/images/results.png" style="width: 80%; height: auto;">
+        <img src="static/images/results.png" style="width: 70%; height: auto;">
         <p class="caption has-text-centered">
-         Zero-shot learning on various models and benchmarks. I / L / E refers to image / location / environmental features embeddings; <b>AP</b> refers to Amazon Parrots; <b>SLP</b> refers to <b>Squamata Lacertidae Podarcis</b>; <b>CRR</b> refers to <b>Chiroptera Rhinolophidae Rhinolophus</b>; <b>CB-C</b> refers to <b>CrypticBio-Common</b>; <b>CB-CU</b> refers to <b>CrypticBio-CommonUnseen</b>; <b>CB-E</b> refers to <b>CrypticBio-Engendered</b>; <b>CB-I</b> refers to <b>CrypticBio-Invasive</b>; <b>WA</b> refers to weighted average; <b>BC</b> refers to <b>BioCLIP</b>;
-<b>BT-B</b> refers to <b>BioTrove-CLIP-BioCLIP</b>; <b>BT-O</b> refers to <b>BioTrove-CLIP-OpenAI</b>; <b>TB</b> refers to <b>TaxaBind</b>. Location (L) and environmental features (E) are TaxaBind embeddings. All new benchmarks report zero-shot accuracy with mixed scientific and vernacular terminology.
+         Zero-shot learning on various models and benchmarks. I / L / E refers to image / location / environmental features embeddings; 
+          <b>AP</b> refers to Amazon Parrots; <b>SLP</b> refers to <b>Squamata Lacertidae Podarcis</b>; 
+          <b>CRR</b> refers to <b>Chiroptera Rhinolophidae Rhinolophus</b>; <b>CB-C</b> refers to <b>CrypticBio-Common</b>; 
+          <b>CB-CU</b> refers to <b>CrypticBio-CommonUnseen</b>; <b>CB-E</b> refers to <b>CrypticBio-Engendered</b>; 
+          <b>CB-I</b> refers to <b>CrypticBio-Invasive</b>; <b>WA</b> refers to weighted average; <b>BC</b> refers to <b>BioCLIP</b>;
+          <b>BT-B</b> refers to <b>BioTrove-CLIP-BioCLIP</b>; <b>BT-O</b> refers to <b>BioTrove-CLIP-OpenAI</b>; 
+          <b>TB</b> refers to <b>TaxaBind</b>. Location (L) and environmental features (E) are TaxaBind embeddings. 
+          All new benchmarks report zero-shot accuracy with mixed scientific and vernacular terminology.
         </p>
       </div>
     </div>
@@ -364,8 +404,10 @@ We randomly select 100 samples from each invasive species cryptic group, filteri
         <div class="content">
 
           <p>
-            This page was built using the <a href="https://github.com/eliahuhorwitz/Academic-project-page-template" target="_blank">Academic Project Page Template</a> which was adopted from the <a href="https://nerfies.github.io" target="_blank">Nerfies</a> project page.
-            You are free to borrow the source code of this website, we just ask that you link back to this page in the footer. <br> This website is licensed under a <a rel="license"  href="http://creativecommons.org/licenses/by-sa/4.0/" target="_blank">Creative
+            This page was built using the <a href="https://github.com/eliahuhorwitz/Academic-project-page-template" target="_blank">Academic Project Page Template</a> 
+            which was adopted from the <a href="https://nerfies.github.io" target="_blank">Nerfies</a> project page.
+            You are free to borrow the source code of this website, we just ask that you link back to this page in the footer. 
+            <br> This website is licensed under a <a rel="license"  href="http://creativecommons.org/licenses/by-sa/4.0/" target="_blank">Creative
             Commons Attribution-ShareAlike 4.0 International License</a>.
           </p>
 
