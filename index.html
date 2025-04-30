@@ -197,13 +197,6 @@
           and <a href="https://observation.org/">Observation.org</a>.
           Images in <b>CrypticBio</b> are annotated with rich metadata including detailed 
           taxonomic descriptions and observation context, enabling extensive filtering and analysis. 
-        </p>
-
-        <p>
-        <div class="image-container" style="text-align: center;">
-        <img src="static/images/metadata.png" style="width: 70%; height: auto;">
-        </div>
-        <p class="caption has-text-centered">   
           Cryptic species groups for each species are organically derived from iNaturalist's record of 
           <b>historical misidentifications</b>. 
           We include species scientific names with <b>multicultural and multilingual species vernacular</b> 
@@ -211,21 +204,28 @@
           <a href="https://www.inaturalist.org/taxa/inaturalist-taxonomy.dwca.zip">iNaturalist Taxonomy Archive</a>,
           to preserve ecological knowledge and increase cultural reach.
         </p>
-        </p>
 
+        <p>
+        <div class="image-container" style="text-align: center;">
+        <img src="static/images/metadata.png" style="width: 70%; height: auto;">
+        </div>
+        <p class="caption has-text-centered">   
+          Spatiotemporal context is included as an additional modality which can then eventually be 
+          aligned with species image-text embedding as shown in  
+          <a href="https://huggingface.co/MVRL/taxabind-vit-b-16">TaxaBind</a>.
+        </p>
+        </p>
+        
         <p>
         <div class="image-container" style="text-align: center;">
         <img src="static/images/seasonality_distribution.png" style="width: 70%; height: auto;">
         </div>
         </p>
-          
+ 
          <p>
         <div class="image-container" style="text-align: center;">
         <img src="static/images/map_species_density_grouped.png" style="width: 70%; height: auto;">
         <p class="caption has-text-centered">
-          Spatiotemporal context is included as an additional modality which can then eventually be 
-          aligned with species image-text embedding as shown in  
-          <a href="https://huggingface.co/MVRL/taxabind-vit-b-16">TaxaBind</a>.
         </p>
         </div>
         </p>
@@ -234,6 +234,10 @@
         <div class="image-container" style="text-align: center;">
         <img src="static/images/similar_georgraphical_distribution.png" style="width: 70%; height: auto;">
         <p class="caption has-text-centered">
+          Cryptic species have historically emerged as a consequence of biogeographic isolation 
+          (natural barriers, such as rivers, mountains, or deserts; deforestation; agricultural expansion; 
+          or man-made structures) which disrupted gene flow between populations and ultimately promoted allopatric 
+          divergence over evolutionary timescales.
           We hypothesize that the integration of spatiotemporal context will provide complementary cues 
           beyond visual appearance alone and ultimately enhance the identification accuracy of cryptic species.
         </p>
