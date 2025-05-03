@@ -30,7 +30,20 @@ Our package expects a valid path to each image to exist in its corresponding met
 | Confounding Species | not publicly available | - | - |
 | Sea Turtles | not publicly available | - | - |
 
-## Tips:
+## Directory:
+
+crypticbio_curate/
+├── crypticbio_curate/            
+│   ├── __init__.py
+│   ├── metadata_loader.py
+│   ├── image_download.py
+│   └── main.py                     
+├── setup.py
+├── requirements.txt
+├── README.md
+├── config.yaml                     
+└── MANIFEST.in
+
 
 ## Acknowledgments
 Parts of this project page were adopted from the [Nerfies](https://nerfies.github.io/) page.
