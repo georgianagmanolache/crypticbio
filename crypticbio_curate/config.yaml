@@ -1,0 +1,13 @@
+dataset:
+  selected_data_file: CrypticBio-Benchmark/CrypticBio-Common.csv
+
+filters:
+  speciesScientificName: ["Bellis perennis"]
+  year: [2023, 2024]
+  hasVernacularName: true
+
+download:
+  output_dir: images
+
+generate_pairs:
+  output_dir: metadata
