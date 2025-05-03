@@ -34,16 +34,15 @@ Our package expects a valid path to each image to exist in its corresponding met
 
 crypticbio_curate/
 ├── crypticbio_curate/
-│   ├── __init__.py
-│   ├── metadata_loader.py      # Load + filter metadata
-│   ├── image_download.py       # Download images from URLs
-│   └── main.py                 # Entrypoint with main()
-├── setup.py                    # Install config
-├── requirements.txt            # Dependencies
-├── config.yaml                 # Your settings
+│ ├── init.py
+│ ├── metadata_loader.py # Load + filter metadata
+│ ├── image_download.py # Download images from URLs
+│ └── main.py # Entrypoint with main()
+├── setup.py # Install config
+├── requirements.txt # Dependencies
+├── config.yaml # Your settings
 ├── README.md
 └── MANIFEST.in
-
 
 ## Acknowledgments
 Parts of this project page were adopted from the [Nerfies](https://nerfies.github.io/) page.
