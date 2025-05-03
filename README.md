@@ -33,15 +33,15 @@ Our package expects a valid path to each image to exist in its corresponding met
 ## Directory:
 
 crypticbio_curate/
-├── crypticbio_curate/            
+├── crypticbio_curate/
 │   ├── __init__.py
-│   ├── metadata_loader.py
-│   ├── image_download.py
-│   └── main.py                     
-├── setup.py
-├── requirements.txt
+│   ├── metadata_loader.py      # Load + filter metadata
+│   ├── image_download.py       # Download images from URLs
+│   └── main.py                 # Entrypoint with main()
+├── setup.py                    # Install config
+├── requirements.txt            # Dependencies
+├── config.yaml                 # Your settings
 ├── README.md
-├── config.yaml                     
 └── MANIFEST.in
 
 
