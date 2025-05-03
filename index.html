@@ -264,24 +264,24 @@
         </p>
         <p>
             <pre><code class="language-python">
-            # Load configuration
-            config = load_config('config.yaml')
-            
-            # Step 1: Process metadata
-            params = config.get('dataset', {})
-            dataset = load_metadata(**params)
-            
-            # Step 2: Filter metadata
-            params = config.get('filters', {})
-            filtered = filter_metadata(dataset, **params)
-            
-            # Step 3: Download images
-            params = config.get('download', {})
-            filtered = image_download(filtered, **params)
-            
-            # Step 4: Download metadata
-            params = config.get('generate_pairs', {})
-            save_dataset(filtered, **params)
+# Load configuration
+config = load_config('config.yaml')
+
+# Step 1: Process metadata
+params = config.get('dataset', {})
+dataset = load_metadata(**params)
+
+# Step 2: Filter metadata
+params = config.get('filters', {})
+filtered = filter_metadata(dataset, **params)
+
+# Step 3: Download images
+params = config.get('download', {})
+filtered = image_download(filtered, **params)
+
+# Step 4: Download metadata
+params = config.get('generate_pairs', {})
+save_dataset(filtered, **params)
             </code></pre>
 
         </p>
