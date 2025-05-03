@@ -263,9 +263,7 @@
           This procedure will generate machine learning-ready data from the downloaded metadata in four steps.
         </p>
         <p>
-          <h3>🔁 Example Workflow (Python)</h3>
-
-            <pre><code class="language-python">
+            <code class="language-python">
             # Load configuration
             config = load_config('config.yaml')
             
@@ -284,7 +282,7 @@
             # Step 4: Download metadata
             params = config.get('generate_pairs', {})
             save_dataset(filtered, **params)
-            </code></pre>
+            </code>
 
         </p>
       </div>
