@@ -1,0 +1,2 @@
+[console_scripts]
+crypticbio_curate = crypticbio_curate.main:main
