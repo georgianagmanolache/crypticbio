@@ -257,7 +257,33 @@
       <h1 class="title is-3">Dataset Curation Pipeline</h1>
       <div class="content">
         <p>
-           
+          Our Github includes the pipeline for the data preparation. 
+          The metadata can be downloaded from the HuggingFace dataset card: <a href="https://huggingface.co/datasets/gmanolache/CrypticBio/tree/main/CrypticBio">CrypticBio</a> (main) 
+          and <a href="https://huggingface.co/datasets/gmanolache/CrypticBio/tree/main/CrypticBio-Benchmark">CrypticBio-Benchmarks</a>. 
+          This procedure will generate machine learning-ready data from the downloaded metadata in four steps.
+        </p>
+        <p>
+            <pre><code class="language-python">
+# Load configuration
+config = load_config('config.yaml')
+
+# Step 1: Process metadata
+params = config.get('dataset', {})
+dataset = load_metadata(**params)
+
+# Step 2: Filter metadata
+params = config.get('filters', {})
+filtered = filter_metadata(dataset, **params)
+
+# Step 3: Download images
+params = config.get('download', {})
+filtered = image_download(filtered, **params)
+
+# Step 4: Download metadata
+params = config.get('generate_pairs', {})
+save_dataset(filtered, **params)
+            </code></pre>
+
         </p>
       </div>
     </div>
@@ -302,7 +328,6 @@
   <div class="hero-body" style="padding-bottom: 1rem;">
     <div class="container">
       <h2 class="title is-4">New Benchmarks</h2>
-     
       
       <div class="content">
         <p>
