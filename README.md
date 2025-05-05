@@ -23,9 +23,9 @@ Our package expects a valid path to each image to exist in its corresponding met
 
 | Name | Original Source | Metadata | Images |
 | --- | --- | --- | --- |
-| Amazon Parrots | [https://github.com/kim2429/AmazonParrots/tree/main/Images](https://github.com/kim2429/AmazonParrots/tree/main/Images) | exisitng_benchmarks/AmazonParrots.csv |  |
-| Chiroptera Rhinolophidae Rhinolophus | [https://zenodo.org/records/10613387](https://zenodo.org/records/10613387) | exisitng_benchmarks/ChiropteraRhinolophidaeRhinolophus.csv  |  |
-| Squamata Lacertidae Podarcis | [https://tinyurl.com/ Podarcis-images](https://tinyurl.com/Podarcis-images) | exisitng_benchmarks/SquamataLacertidaePodarcis.csv |  |
+| Amazon Parrots | [https://github.com/kim2429/AmazonParrots/tree/main/Images](https://github.com/kim2429/AmazonParrots/tree/main/Images) | exisisting_benchmarks/AmazonParrots.csv |  |
+| Chiroptera Rhinolophidae Rhinolophus | [https://zenodo.org/records/10613387](https://zenodo.org/records/10613387) | exisisting_benchmarks/ChiropteraRhinolophidaeRhinolophus.csv  |  |
+| Squamata Lacertidae Podarcis | [https://tinyurl.com/ Podarcis-images](https://tinyurl.com/Podarcis-images) | exisisting_benchmarks/SquamataLacertidaePodarcis.csv |  |
 | Bumble Bees | not publicly available | - | - |
 | Confounding Species | not publicly available | - | - |
 | Sea Turtles | not publicly available | - | - |
