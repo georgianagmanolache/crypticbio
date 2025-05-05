@@ -1,6 +1,6 @@
 [tool.poetry]
 name = "crypticbio"
-version = "0.1.0"
+version = "0.2.0"
 description = "CrypticBio: A Large Multimodal Dataset for Visually Confusing Biodiversity"
 authors = ["Georgiana Manolache"]
 license = "CC-BY-4.0"
@@ -21,6 +21,7 @@ classifiers = [
     "Programming Language :: Python :: 3.11",
     "Topic :: Scientific/Engineering :: Information Analysis",
 ]
+include = ["README.md", "CHANGELOG.md"]
 
 [tool.poetry.dependencies]
 python = ">=3.9,<4.0"
