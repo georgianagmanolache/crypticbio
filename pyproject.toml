@@ -23,7 +23,6 @@ classifiers = [
 include = ["README.md", "CHANGELOG.md"]
 
 [tool.poetry.dependencies]
-python = ">=3.9,<4.0"
 datasets = "*"
 requests = "*"
 
