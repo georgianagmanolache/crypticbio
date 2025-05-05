@@ -79,3 +79,6 @@ Desktop.ini
 # Pylint
 pylint-report.txt
 pylint-global.txt
+
+# pypi
+pypi_token.txt
