@@ -1,6 +1,4 @@
 import os
-import requests
-from tqdm import tqdm
 from datasets import load_dataset
 import yaml
 
