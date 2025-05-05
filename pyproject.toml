@@ -2,7 +2,7 @@
 name = "crypticbio"
 version = "0.1.0"
 description = "CrypticBio: A Large Multimodal Dataset for Visually Confusing Biodiversity"
-authors = ["Georgiana G. Manolache"]
+authors = ["Georgiana Manolache"]
 license = "CC-BY-4.0"
 readme = "README.md"
 homepage = "https://georgianagmanolache.github.io/crypticbio"
