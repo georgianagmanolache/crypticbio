@@ -315,8 +315,21 @@ def write_joined(z: zipfile.ZipFile, occ_member: str, db: sqlite3.Connection, ou
             }
 
             # drop rows where ANY required field is empty/null
+            # Define exceptions: (class_name, field_that_can_be_empty)
+            EXCEPTIONS = [
+                ("Squamata", "order"),
+            ]
+
+            def is_exception(row):
+                for class_name, field in EXCEPTIONS:
+                    if row.get("class") == class_name and is_empty(row.get(field)):
+                        return True
+                return False
+
+            # drop rows unless exception applies
             if any(is_empty(out_row[c]) for c in REQUIRED_OUT_COLS):
-                continue
+                if not is_exception(out_row):
+                    continue
 
             if not wrote_header:
                 writer.writerow(REQUIRED_OUT_COLS)
@@ -326,7 +339,7 @@ def write_joined(z: zipfile.ZipFile, occ_member: str, db: sqlite3.Connection, ou
 
 def main():
     if len(sys.argv) < 3:
-        print("Usage: python join_gbif_occ_multimedia_streaming.py <gbif_download.zip> <out.csv>")
+        print("Usage: python gbif_download.py <gbif_download.zip> <out.csv>")
         sys.exit(1)
 
     zip_path = sys.argv[1]
