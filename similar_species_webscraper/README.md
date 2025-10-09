@@ -1,7 +1,7 @@
 # Similar Species Scraper
 
 This project lets you **automatically scrape “Similar Species”** from [iNaturalist.org](https://www.inaturalist.org) for any list of scientific species names.  
-It uses the official iNaturalist API to resolve the taxon ID and **Selenium** to parse the “Similar Species” tab., e.g., [Ranunculus repens](https://www.inaturalist.org/taxa/48229-Ranunculus-repens#similar-tab)
+It uses the official iNaturalist API to resolve the taxon ID and **Selenium** to parse the “Similar Species” tab., e.g., [Ranunculus repens](https://www.inaturalist.org/taxa/48229-Ranunculus-repens#similar-tab).
 No manual driver installation required — it works with **Selenium Manager** and supports **Chrome**, **Edge**, **Firefox**, and **Safari**.
 
 ---
@@ -18,13 +18,13 @@ No manual driver installation required — it works with **Selenium Manager** an
 ---
 
 ## ⚙️ Setup
-# Clone the repo and enter the tool folder
+### Clone the repo and enter the tool folder
 ```bash
 git clone https://github.com/georgianagmanolache/crypticbio.git
 cd crypticbio/similar_species_webscraper
 ```
 
-# Create a virtual environment 
+### Create a virtual environment 
 maxcOS/Linux
 ```bash
 python3 -m venv .venv
@@ -36,24 +36,24 @@ py -m venv .venv
 .\.venv\Scripts\Activate.ps1
 ```
 
-# Install dependencies
+### Install dependencies
 ```bash
 pip install --upgrade pip
 pip install -r requirements.txt
 ```
 
-# Prepare species list
+### Prepare species list
 Donwload GBIF taxonomy backbone.zip from https://hosted-datasets.gbif.org/datasets/backbone/current/. 
 ```bash
 wget -nc -P similar_species_webscraper/ https://hosted-datasets.gbif.org/datasets/backbone/current/backbone.zip
 ```
-Extract GBIF Taxonomy species names in gbif_species.txt:
+Extract GBIF Taxonomy species names in `gbif_species.txt` using `extract_taxa.py`:
 ```bash
 python similar_species_webscraper/extract_taxa.py   
 ```
 
-# Run the scraper
-Extract similar species as list of dictionary in a .json; 
+### Run the scraper
+Extract similar species as list of dictionary in a `json` using `similar_species_webscraper.py`; you need to specify the input species file, e.g., `gbif_species.txt`, and the json output file, e.g., `similar_gbif_species.json`
 ```bash
 python similar_species_webscraper/similar_species_webscraper.py similar_species_webscraper/gbif_species.txt similar_species_webscraper/similar_gbif_species.json
 ```
