@@ -243,7 +243,7 @@ if __name__ == "__main__":
 
     print(f"✅ Loaded {len(species_list)} species from {species_file}")
 
-    out_file = f"similar_species_webscraper/{sys.argv[2]}.json"
+    out_file = sys.argv[2]
 
     # Headless is honored for Chrome/Edge/Firefox; Safari always headed.
     scrape_similar_for_species_list(

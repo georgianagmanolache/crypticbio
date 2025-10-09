@@ -1,7 +1,7 @@
 # Similar Species Scraper
 
 This project lets you **automatically scrape “Similar Species”** from [iNaturalist.org](https://www.inaturalist.org) for any list of scientific species names.  
-It uses the official iNaturalist API to resolve the taxon ID and **Selenium** to parse the “Similar” tab.   
+It uses the official iNaturalist API to resolve the taxon ID and **Selenium** to parse the “Similar Species” tab., e.g., [Ranunculus repens](https://www.inaturalist.org/taxa/48229-Ranunculus-repens#similar-tab)
 No manual driver installation required — it works with **Selenium Manager** and supports **Chrome**, **Edge**, **Firefox**, and **Safari**.
 
 ---
@@ -43,7 +43,7 @@ pip install -r requirements.txt
 ```
 
 # Prepare species list
-Donwload GBIF Taxonomy backbone.zip from https://hosted-datasets.gbif.org/datasets/backbone/current/. 
+Donwload GBIF taxonomy backbone.zip from https://hosted-datasets.gbif.org/datasets/backbone/current/. 
 ```bash
 wget -nc -P similar_species_webscraper/ https://hosted-datasets.gbif.org/datasets/backbone/current/backbone.zip
 ```
@@ -59,7 +59,7 @@ python similar_species_webscraper/similar_species_webscraper.py similar_species_
 ```
 An example is already avaiable with just 3 species similar_species_example.json:
 ```bash
-python similar_species_webscraper/similar_species_webscraper.py similar_species_webscraper/species_example.txt similar_species_webscraper/similar_species_example.json
+python similar_species_webscraper/similar_species_webscraper.py similar_species_webscraper/example/species_example.txt similar_species_webscraper/example/similar_species_example.json
 ```
 similar_species_example.json
 ```bash
