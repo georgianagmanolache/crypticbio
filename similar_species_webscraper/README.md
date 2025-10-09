@@ -13,38 +13,37 @@ No manual driver installation required — it works with **Selenium Manager** an
 - At least one browser installed: **Chrome**, **Microsoft Edge**, **Firefox**, or **Safari** (macOS).  
 - (macOS + Safari) Enable **Develop → Allow Remote Automation** if using Safari.
 
-> 🧠 Selenium Manager will automatically handle drivers — no need for chromedriver or geckodriver.
+> Selenium Manager will automatically handle drivers — no need for chromedriver or geckodriver.
 
 ---
 
 ## ⚙️ Setup
-
+# Clone the repo and enter the tool folder
 ```bash
-# Create and enter project directory
-mkdir inat-similar-scraper
-cd inat-similar-scraper
+git clone https://github.com/georgianagmanolache/crypticbio.git
+cd crypticbio/similar_species_webscraper
+```
 
-# Create a virtual environment (recommended)
+# Create a virtual environment 
+maxcOS/Linux
+```bash
 python3 -m venv .venv
-# Activate
-source .venv/bin/activate       # macOS/Linux
-# .venv\Scripts\Activate.ps1    # Windows PowerShell
-
-# Create requirements file
-cat > requirements.txt << 'EOF'
-selenium>=4.6.0
-requests>=2.31.0
-beautifulsoup4>=4.12.2
-lxml>=4.9.3
-EOF
+source .venv/bin/activate
+```
+Windows (PowerShell)
+```bash
+py -m venv .venv
+.\.venv\Scripts\Activate.ps1
+```
 
 # Install dependencies
+```bash
 pip install --upgrade pip
 pip install -r requirements.txt
 ```
 
-## 📝 Changing the Species List
-Donwload GBIF Taxonomy
+# Prepare species list
+Donwload GBIF Taxonomy backbone.zip from https://hosted-datasets.gbif.org/datasets/backbone/current/. 
 ```bash
 wget -nc -P similar_species_webscraper/ https://hosted-datasets.gbif.org/datasets/backbone/current/backbone.zip
 ```
@@ -52,11 +51,12 @@ Extract GBIF Taxonomy species names in gbif_species.txt:
 ```bash
 python similar_species_webscraper/extract_taxa.py   
 ```
-Extract similar species as list of dicttionary in a .json; 
+
+# Run the scraper
+Extract similar species as list of dictionary in a .json; 
 ```bash
 python similar_species_webscraper/similar_species_webscraper.py similar_species_webscraper/gbif_species.txt similar_species_webscraper/similar_gbif_species.json
 ```
-
 An example is already avaiable with just 3 species similar_species_example.json:
 ```bash
 python similar_species_webscraper/similar_species_webscraper.py similar_species_webscraper/species_example.txt similar_species_webscraper/similar_species_example.json
