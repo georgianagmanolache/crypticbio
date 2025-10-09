@@ -1,18 +1,68 @@
-# iNaturalist Similar Species Scraper
+# Similar Species Scraper
 
 This project lets you **automatically scrape “Similar Species”** from [iNaturalist.org](https://www.inaturalist.org) for any list of scientific species names.  
-It uses the official iNaturalist API to resolve the taxon ID and Selenium + Chrome to parse the “Similar” tab.
+It uses the official iNaturalist API to resolve the taxon ID and **Selenium** to parse the “Similar” tab.   
+No manual driver installation required — it works with **Selenium Manager** and supports **Chrome**, **Edge**, **Firefox**, and **Safari**.
 
 ---
 
-## 📦 1. Installation
+## 📦 Installation
 
 ### Prerequisites
 - Python 3.10 or higher  
-- Google Chrome installed  
-- Git (optional)
+- At least one browser installed: **Chrome**, **Microsoft Edge**, **Firefox**, or **Safari** (macOS).  
+- (macOS + Safari) Enable **Develop → Allow Remote Automation** if using Safari.
 
-### Clone the project
+> 🧠 Selenium Manager will automatically handle drivers — no need for chromedriver or geckodriver.
+
+---
+
+## ⚙️ Setup
+
 ```bash
-git clone https://github.com/georgianagmanolache/webscraper
+# Create and enter project directory
+mkdir inat-similar-scraper
 cd inat-similar-scraper
+
+# Create a virtual environment (recommended)
+python3 -m venv .venv
+# Activate
+source .venv/bin/activate       # macOS/Linux
+# .venv\Scripts\Activate.ps1    # Windows PowerShell
+
+# Create requirements file
+cat > requirements.txt << 'EOF'
+selenium>=4.6.0
+requests>=2.31.0
+beautifulsoup4>=4.12.2
+lxml>=4.9.3
+EOF
+
+# Install dependencies
+pip install --upgrade pip
+pip install -r requirements.txt
+```
+
+## 📝 Changing the Species List
+Example:
+```bash
+python similar_species_webscraper/similar_species_webscraper.py similar_species_webscraper/species_example.txt
+```
+
+Donwload GBIF Taxonomy
+```bash
+wget -nc -P similar_species_webscraper/ https://hosted-datasets.gbif.org/datasets/backbone/current/backbone.zip
+```
+Extract GBIF Taxonomy species names in gbif_species.txt:
+```bash
+python similar_species_webscraper/extract_taxa.py   
+```
+Extract similar species as list of dicttionary in a .json; 
+```bash
+python similar_species_webscraper/similar_species_webscraper.py similar_species_webscraper/gbif_species.txt
+```
+
+An example is already avaiable with just 3 species similar_species_example.json:
+```bash
+python similar_species_webscraper/similar_species_webscraper.py similar_species_webscraper/species_example.txt
+```
