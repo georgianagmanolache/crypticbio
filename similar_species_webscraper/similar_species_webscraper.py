@@ -229,8 +229,8 @@ def read_species_list(filepath):
 
 if __name__ == "__main__":
 
-    if len(sys.argv) < 2:
-        print("❌ Usage: python similar_species_webscraper.py <species_list.txt>")
+    if len(sys.argv) < 3:
+        print("❌ Usage: python similar_species_webscraper.py <input_species_list.txt> <output_similar_species.json>")
         sys.exit(1)
 
     species_file = sys.argv[1]
@@ -243,7 +243,7 @@ if __name__ == "__main__":
 
     print(f"✅ Loaded {len(species_list)} species from {species_file}")
 
-    out_file = f"similar_species_webscraper/similar_{os.path.splitext(os.path.basename(species_file))[0]}.json"
+    out_file = f"similar_species_webscraper/{sys.argv[2]}.json"
 
     # Headless is honored for Chrome/Edge/Firefox; Safari always headed.
     scrape_similar_for_species_list(
