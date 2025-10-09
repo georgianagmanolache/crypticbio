@@ -53,7 +53,7 @@ python similar_species_webscraper/extract_taxa.py
 ```
 
 ### Run the scraper
-Extract similar species as list of dictionary in a `json` using `similar_species_webscraper.py`; you need to specify the input species file, e.g., `gbif_species.txt`, and the json output file, e.g., `similar_gbif_species.json`
+Extract similar species as dictionary in a `json` using `similar_species_webscraper.py`; you need to specify the input species file, e.g., `gbif_species.txt`, and the json output file, e.g., `similar_gbif_species.json`
 ```bash
 python similar_species_webscraper/similar_species_webscraper.py similar_species_webscraper/gbif_species.txt similar_species_webscraper/similar_gbif_species.json
 ```
