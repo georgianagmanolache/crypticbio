@@ -47,7 +47,7 @@ Donwload GBIF taxonomy backbone.zip from https://hosted-datasets.gbif.org/datase
 ```bash
 wget -nc -P similar_species_webscraper/ https://hosted-datasets.gbif.org/datasets/backbone/current/backbone.zip
 ```
-Extract GBIF Taxonomy species names in `gbif_species.txt` using `extract_taxa.py`:
+Extract GBIF taxonomy species names in `gbif_species.txt` using `extract_taxa.py`:
 ```bash
 python similar_species_webscraper/extract_taxa.py   
 ```
@@ -57,11 +57,11 @@ Extract similar species as dictionary in a `json` using `similar_species_webscra
 ```bash
 python similar_species_webscraper/similar_species_webscraper.py similar_species_webscraper/gbif_species.txt similar_species_webscraper/similar_gbif_species.json
 ```
-An example is already avaiable with just 3 species similar_species_example.json:
+An example is already avaiable with just 3 species `similar_species_example.json`:
 ```bash
 python similar_species_webscraper/similar_species_webscraper.py similar_species_webscraper/example/species_example.txt similar_species_webscraper/example/similar_species_example.json
 ```
-similar_species_example.json
+`similar_species_example.json`
 ```bash
 {
     "Ranunculus repens": [
