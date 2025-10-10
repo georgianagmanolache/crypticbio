@@ -1,7 +1,26 @@
 # iNaturlaist Vernaculars Downloader
 
 This project lets you **download scpeises data** from [iNaturlaist](https://www.inaturlaist.org).
-The vernaculars are downloaded from iNaturalist taxonomy https://www.inaturalist.org/taxa/inaturalist-taxonomy.dwca.zip:
+The vernaculars are downloaded as json from iNaturalist taxonomy https://www.inaturalist.org/taxa/inaturalist-taxonomy.dwca.zip.
+
+Example `vernaculars_english.json`:
+```
+{
+  "Aramus guarauna": [
+    "Limpkin",
+    "Scolopaceous Courlan",
+    "courlan"
+  ],
+  "Cariama cristata": [
+    "Crested Cariama",
+    "Red-legged Seriema"
+  ],
+  "Chunga burmeisteri": [
+    "Black-legged Seriema"
+  ],
+  ...
+}
+```
 
 > Notes:
 > - This script downloads vernaculars per specified language as dictonaries in jsons.
@@ -21,7 +40,7 @@ The vernaculars are downloaded from iNaturalist taxonomy https://www.inaturalist
 ### Clone the repo and enter the tool folder
 ```bash
 git clone https://github.com/georgianagmanolache/crypticbio.git
-cd crypticbio/vernsculars_download
+cd crypticbio/vernaculars_download
 ```
 
 ### Create a virtual environment 
