@@ -1,9 +1,12 @@
 # CrypticBio: A Large Multimodal Dataset for Visually Confusing Species
-We present [CrypticBio](https://huggingface.co/datasets/gmanolache/CrypticBio), the largest publicly available multimodal dataset of visually confusing species groups, specifically curated to support the development of AI models in the context of biodiversity identification applications. Visually confusing or cryptic species are groups of two or more taxa that are nearly indistinguishable based on visual characteristics alone. We open source-data the data pipeline, CrypticBio-Curate, which allows for custom subsets curation.
+We present [CrypticBio](https://huggingface.co/datasets/gmanolache/CrypticBio), the largest publicly available multimodal dataset of visually confusing species groups, specifically curated to support the development of AI models in the context of biodiversity identification applications. Visually confusing or cryptic species are groups of two or more taxa that are nearly indistinguishable based on visual characteristics alone. We open source-data the data pipeline, `CrypticBio-Curate`, which allows for custom subsets curation.
 
 
 ## Data Preprocessing
 Before using this script, download the [metadata](https://huggingface.co/datasets/gmanolache/CrypticBio) from the Hugging Face repo.
+
+Aditionally, the dataset can be recreated using:
+
 
 ## Models
 
@@ -30,8 +33,22 @@ Our package expects a valid path to each image to exist in its corresponding met
 | Confounding Species | not publicly available | - | - |
 | Sea Turtles | not publicly available | - | - |
 
+## New Benchmarks & Results
+Our new benchmarks and reproducible experiment results are avaiable in [new_benchmarks](https://github.com/georgianagmanolache/crypticbio/tree/master/new_benchmarks).
+
+## Similar Species Webscraper
+Our reproducible similar species webscraper is avaiable in [similar_species_webscraper](https://github.com/georgianagmanolache/crypticbio/tree/master/similar_species_webscraper).
+
+
 ## Acknowledgments
 Parts of this project page were adopted from the [Nerfies](https://nerfies.github.io/) page.
 
 ## Website License
-<a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-sa/4.0/88x31.png" /></a><br />This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International License</a>.
+<a rel="license" href="https://creativecommons.org/licenses/by-nc/4.0/">
+  <img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-nc/4.0/88x31.png" />
+</a><br />
+This work is licensed under a
+<a rel="license" href="https://creativecommons.org/licenses/by-nc/4.0/">
+  Creative Commons Attribution-NonCommercial 4.0 International License
+</a>.
+
