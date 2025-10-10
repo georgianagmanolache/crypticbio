@@ -33,55 +33,7 @@ Example `similar_species_example.json`:
         "Geum urbanum",
         "Potentilla indica"
     ],
-    "Ficaria verna": [
-        "Caltha palustris",
-        "Glechoma hederacea",
-        "Gagea lutea",
-        "Centella asiatica",
-        "Lysimachia nummularia",
-        "Eranthis hyemalis",
-        "Anemonoides ranunculoides",
-        "Ranunculus repens",
-        "Asarum europaeum",
-        "Alliaria petiolata",
-        "Ranunculus fascicularis",
-        "Hydrocotyle americana",
-        "Ranunculus abortivus",
-        "Chelidonium majus",
-        "Ranunculus californicus",
-        "Packera aurea",
-        "Ranunculus bulbosus",
-        "Dichondra carolinensis",
-        "Claytonia perfoliata",
-        "Hydrocotyle ranunculoides",
-        "Tussilago farfara",
-        "Ranunculus bullatus",
-        "Chrysosplenium alternifolium",
-        "Dichondra repens"
-    ],
-    "Caltha palustris": [
-        "Ficaria verna",
-        "Ranunculus repens",
-        "Caltha leptosepala",
-        "Lysimachia nummularia",
-        "Chelidonium majus",
-        "Anemonoides ranunculoides",
-        "Ranunculus cassubicus",
-        "Caltha chionophila",
-        "Ranunculus hispidus",
-        "Calla palustris",
-        "Eranthis hyemalis",
-        "Chelidonium diphyllum",
-        "Asarum canadense",
-        "Caltha natans",
-        "Argentina anserina",
-        "Ranunculus abortivus",
-        "Packera aurea",
-        "Hydrocotyle ranunculoides",
-        "Tussilago farfara",
-        "Caltha biflora",
-        "Alliaria petiolata"
-    ]
+    ...
 }
 ```
 
