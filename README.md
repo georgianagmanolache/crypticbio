@@ -5,7 +5,10 @@ We present [CrypticBio](https://huggingface.co/datasets/gmanolache/CrypticBio), 
 ## Data Preprocessing
 Before using this script, download the [metadata](https://huggingface.co/datasets/gmanolache/CrypticBio) from the Hugging Face repo.
 
-Aditionally, the dataset can be recreated using:
+This dataset can be recreated using:
+1. [gbif_download](https://github.com/georgianagmanolache/crypticbio/tree/master/gbif_download) which contains step-by-step instruction to download metadata (i.e., `identifier` or link,`license`,`species` in scinetific binomial,`year`,`month`,`day`,`decimalLatitude`,`decimalLongitude`,`kingdom`,`phylum`,`class`,`order`,`family`,`genus`,`taxonRank` to filter non-species taxa) from GBIF DOIs.
+2. [similar_species_webscraper](https://github.com/georgianagmanolache/crypticbio/tree/master/similar_species_webscraper) which contains step-by step-instruction to download `Similar Species` from iNaturalist.
+3. 
 
 
 ## Models
@@ -43,7 +46,7 @@ Our reproducible similar species webscraper is avaiable in [similar_species_webs
 ## Acknowledgments
 Parts of this project page were adopted from the [Nerfies](https://nerfies.github.io/) page.
 
-## Website License
+## License
 <a rel="license" href="https://creativecommons.org/licenses/by-nc/4.0/">
   <img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-nc/4.0/88x31.png" />
 </a><br />
