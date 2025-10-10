@@ -8,7 +8,7 @@ Before using this script, download the [metadata](https://huggingface.co/dataset
 This dataset can be recreated using:
 1. [gbif_download](https://github.com/georgianagmanolache/crypticbio/tree/master/gbif_download) which contains step-by-step instruction to download metadata (i.e., `identifier` or link,`license`,`species` in scinetific binomial,`year`,`month`,`day`,`decimalLatitude`,`decimalLongitude`,`kingdom`,`phylum`,`class`,`order`,`family`,`genus`,`taxonRank` to filter non-species taxa) from GBIF DOIs.
 2. [vernaculars_download](https://github.com/georgianagmanolache/crypticbio/tree/master/vernaculars_download) which contains step-by-step instruction to download language specific vernaculars. 
-3. [similar_species_webscraper](https://github.com/georgianagmanolache/crypticbio/tree/master/similar_species_webscraper) which contains step-by step-instruction to download `Similar Species` from iNaturalist.
+3. [similar_species_webscraper](https://github.com/georgianagmanolache/crypticbio/tree/master/similar_species_webscraper) which contains step-by step-instruction to download "Similar Species" from iNaturalist.
 
 ## Models
 
