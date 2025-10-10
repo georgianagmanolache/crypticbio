@@ -1,8 +1,45 @@
-# Similar Species Scraper
+# GBIF Species Donwloader
 
-This project lets you **automatically scrape “Similar Species”** from [iNaturalist.org](https://www.inaturalist.org) for any list of scientific species names.  
-It uses the official iNaturalist API to resolve the taxon ID and **Selenium** to parse the “Similar Species” tab., e.g., [Ranunculus repens](https://www.inaturalist.org/taxa/48229-Ranunculus-repens#similar-tab).
-No manual driver installation required — it works with **Selenium Manager** and supports **Chrome**, **Edge**, **Firefox**, and **Safari**.
+This project lets you **download scpeises data** from [GBIF](https://www.gbif.org).
+It uses the data format available in GBIF:
+- **Container:** ZIP archive (Darwin Core Archive, **DwC-A**)
+- **Character encoding:** UTF-8
+- **Line endings:** LF (`\n`)
+- **Delimiter:** Tab (`\t`) in text tables
+- **Header row:** Present (first line = column names)
+- **Null / missing values:** Usually empty string; sometimes `\N` (treat both as null)
+- **Quoting/escaping:** None (plain TSV)
+
+Typical files inside the ZIP:
+
+- `occurrence.txt`  
+  Tab-delimited table with one row per occurrence record (core file).
+
+- `multimedia.txt` *(optional)*  
+  Tab-delimited table of related media (images, audio, etc.); joined to the core via `coreid`, `occurrenceID`, or `gbifID`.
+
+- `verbatim.txt` *(optional)*  
+  Raw, un-interpreted source fields.
+
+- `reference.txt` *(optional)*  
+  Additional Darwin Core extensions.
+
+- `meta.xml`  
+  Mapping file describing how each text file’s columns map to Darwin Core terms (schema for the archive).
+
+- `eml.xml` 
+  Dataset metadata in EML format (title, creators, license, citation, etc.).
+
+- `citation.txt` *(optional)*  
+  Plain-text citation to use for the download.
+
+- `README.html` *(optional)*  
+  Human-readable info about the download.
+
+> Notes:
+> - Some exports may include `occurrence.csv` instead of `.txt`, but content is still tab-delimited.
+> - This script uses mainly `occurrence` and  `multimedia` files.
+
 
 ---
 
@@ -10,10 +47,6 @@ No manual driver installation required — it works with **Selenium Manager** an
 
 ### Prerequisites
 - Python 3.10 or higher  
-- At least one browser installed: **Chrome**, **Microsoft Edge**, **Firefox**, or **Safari** (macOS).  
-- (macOS + Safari) Enable **Develop → Allow Remote Automation** if using Safari.
-
-> Selenium Manager will automatically handle drivers — no need for chromedriver or geckodriver.
 
 ---
 
@@ -21,7 +54,7 @@ No manual driver installation required — it works with **Selenium Manager** an
 ### Clone the repo and enter the tool folder
 ```bash
 git clone https://github.com/georgianagmanolache/crypticbio.git
-cd crypticbio/similar_species_webscraper
+cd crypticbio/gbif_download
 ```
 
 ### Create a virtual environment 
@@ -36,24 +69,24 @@ py -m venv .venv
 .\.venv\Scripts\Activate.ps1
 ```
 
-### Install dependencies
-```bash
-pip install --upgrade pip
-pip install -r requirements.txt
-```
-
 ### Prepare species list
-Donwload GBIF files from https://hosted-datasets.gbif.org/datasets/backbone/current/. 
-```bash
-wget -nc -P similar_species_webscraper/ https://hosted-datasets.gbif.org/datasets/backbone/current/backbone.zip
-```
-Extract GBIF Taxonomy species names in `gbif_species.txt` using `extract_taxa.py`:
-```bash
-python similar_species_webscraper/extract_taxa.py   
-```
+The CrypticBio list of GBIF download DOIs:
+- https://doi.org/10.15468/dl.7sagsw
+- https://doi.org/10.15468/dl.ezf88w
+- https://doi.org/10.15468/dl.umgadx
+- https://doi.org/10.15468/dl.6vb583
+- https://doi.org/10.15468/dl.z7fgt2
+- https://doi.org/10.15468/dl.mbmsmm
+- https://doi.org/10.15468/dl.eg3pv4
+- https://doi.org/10.15468/dl.59pyzp
+- https://doi.org/10.15468/dl.pz84ny
+- https://doi.org/10.15468/dl.kjmm6s
+
+You will be redirected to the GBIF download landing page for that specific result.
+Click Download to get the ZIP (it includes occurrence.txt, meta.xml, citations.txt, etc.).
 
 ### Data extraction
-An example is already avaiable with just 3 species similar_species_example.json:
+Each file must be downloaded with 
 ```bash
 python python gbif_download/gbif_download.py gbif_download/test.zip gbif_download/output.csv
 ```
