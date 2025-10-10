@@ -1,4 +1,4 @@
-# GBIF Species Donwloader
+# GBIF Species Downloader
 
 This project lets you **download scpeises data** from [GBIF](https://www.gbif.org).
 It uses the data format available in GBIF:
@@ -86,7 +86,11 @@ You will be redirected to the GBIF download landing page for that specific resul
 Click Download to get the ZIP (it includes occurrence.txt, meta.xml, citations.txt, etc.).
 
 ### Data extraction
-Each file must be downloaded with 
+Each file must be downloaded with `gbif_download.py`:
+```bash
+python python gbif_download.py <input.zip> <output.csv>
+```
+The repo contains an example file `output.csv` generated from GBIF input `test.zip`:
 ```bash
 python python gbif_download/gbif_download.py gbif_download/test.zip gbif_download/output.csv
 ```
