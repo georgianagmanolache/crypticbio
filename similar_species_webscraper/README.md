@@ -4,6 +4,87 @@ This project lets you **automatically scrape “Similar Species”** from [iNatu
 It uses the official iNaturalist API to resolve the taxon ID and **Selenium** to parse the “Similar Species” tab., e.g., [Ranunculus repens](https://www.inaturalist.org/taxa/48229-Ranunculus-repens#similar-tab).
 No manual driver installation required — it works with **Selenium Manager** and supports **Chrome**, **Edge**, **Firefox**, and **Safari**.
 
+Example `similar_species_example.json`:
+```
+{
+    "Ranunculus repens": [
+        "Ranunculus acris",
+        "Ranunculus bulbosus",
+        "Ranunculus hispidus",
+        "Ranunculus lanuginosus",
+        "Ranunculus occidentalis",
+        "Ranunculus sardous",
+        "Ranunculus polyanthemos",
+        "Ranunculus orthorhynchus",
+        "Ficaria verna",
+        "Ranunculus auricomus",
+        "Ranunculus multifidus",
+        "Potentilla reptans",
+        "Caltha palustris",
+        "Chelidonium majus",
+        "Petroselinum crispum",
+        "Argentina anserina",
+        "Ranunculus sceleratus",
+        "Anemonoides ranunculoides",
+        "Artemisia vulgaris",
+        "Ranunculus uncinatus",
+        "Ranunculus lappaceus",
+        "Ranunculus californicus",
+        "Geum urbanum",
+        "Potentilla indica"
+    ],
+    "Ficaria verna": [
+        "Caltha palustris",
+        "Glechoma hederacea",
+        "Gagea lutea",
+        "Centella asiatica",
+        "Lysimachia nummularia",
+        "Eranthis hyemalis",
+        "Anemonoides ranunculoides",
+        "Ranunculus repens",
+        "Asarum europaeum",
+        "Alliaria petiolata",
+        "Ranunculus fascicularis",
+        "Hydrocotyle americana",
+        "Ranunculus abortivus",
+        "Chelidonium majus",
+        "Ranunculus californicus",
+        "Packera aurea",
+        "Ranunculus bulbosus",
+        "Dichondra carolinensis",
+        "Claytonia perfoliata",
+        "Hydrocotyle ranunculoides",
+        "Tussilago farfara",
+        "Ranunculus bullatus",
+        "Chrysosplenium alternifolium",
+        "Dichondra repens"
+    ],
+    "Caltha palustris": [
+        "Ficaria verna",
+        "Ranunculus repens",
+        "Caltha leptosepala",
+        "Lysimachia nummularia",
+        "Chelidonium majus",
+        "Anemonoides ranunculoides",
+        "Ranunculus cassubicus",
+        "Caltha chionophila",
+        "Ranunculus hispidus",
+        "Calla palustris",
+        "Eranthis hyemalis",
+        "Chelidonium diphyllum",
+        "Asarum canadense",
+        "Caltha natans",
+        "Argentina anserina",
+        "Ranunculus abortivus",
+        "Packera aurea",
+        "Hydrocotyle ranunculoides",
+        "Tussilago farfara",
+        "Caltha biflora",
+        "Alliaria petiolata"
+    ]
+}
+```
+
 ---
 
 ## 📦 Installation
