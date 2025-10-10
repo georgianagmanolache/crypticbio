@@ -40,6 +40,10 @@ Typical files inside the ZIP:
 > - Some exports may include `occurrence.csv` instead of `.txt`, but content is still tab-delimited.
 > - This script uses mainly `occurrence` and  `multimedia` files.
 
+Example `output.csv`:
+```
+
+```
 
 ---
 
@@ -92,5 +96,5 @@ python python gbif_download.py <input.zip> <output.csv>
 ```
 The repo contains an example file `output.csv` generated from GBIF input `test.zip`:
 ```bash
-python python gbif_download/gbif_download.py gbif_download/test.zip gbif_download/output.csv
+python python gbif_download.py test.zip output.csv
 ```

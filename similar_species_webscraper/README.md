@@ -78,19 +78,19 @@ pip install -r requirements.txt
 ### Prepare species list
 Donwload GBIF taxonomy backbone.zip from https://hosted-datasets.gbif.org/datasets/backbone/current/. 
 ```bash
-wget -nc -P similar_species_webscraper/ https://hosted-datasets.gbif.org/datasets/backbone/current/backbone.zip
+wget -nc -P https://hosted-datasets.gbif.org/datasets/backbone/current/backbone.zip
 ```
 Extract GBIF taxonomy species names in `gbif_species.txt` using `extract_taxa.py`:
 ```bash
-python similar_species_webscraper/extract_taxa.py   
+python extract_taxa.py   
 ```
 
 ### Run the scraper
 Extract similar species as dictionary in a `json` using `similar_species_webscraper.py`; you need to specify the input species file, e.g., `gbif_species.txt`, and the json output file, e.g., `similar_gbif_species.json`
 ```bash
-python similar_species_webscraper/similar_species_webscraper.py similar_species_webscraper/gbif_species.txt similar_species_webscraper/similar_gbif_species.json
+python similar_species_webscraper.py gbif_species.txt similar_gbif_species.json
 ```
 An example is already avaiable with just 3 species `similar_species_example.json`:
 ```bash
-python similar_species_webscraper/similar_species_webscraper.py similar_species_webscraper/example/species_example.txt similar_species_webscraper/example/similar_species_example.json
+python similar_species_webscraper.py example/species_example.txt example/similar_species_example.json
 ```
